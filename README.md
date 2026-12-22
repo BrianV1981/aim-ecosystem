@@ -181,7 +181,7 @@ These earlier single-CLI vessels, concept specs, and prototypes were superseded 
 - `aim-skills` *(private)* — Legacy skills index; replaced by `aim-skill-library`.
 - **[aim-calc-skill](https://github.com/BrianV1981/aim-calc-skill)** — Standalone calculator skill (`aim-calc` now ships inside `aim-skill-library`).
 - **[aim](https://github.com/BrianV1981/aim)** — Original March 2026 Gemini CLI framework.
-- **[aim-wiki](https://github.com/BrianV1981/aim-wiki)** — Earlier public Obsidian vault; superseded by `aim-knowledge`.
+- `aim-wiki` *(removed)* — Earlier public Obsidian vault; fully consolidated into **[aim-knowledge](https://github.com/BrianV1981/aim-knowledge)**.
 - **[aim-swarm](https://github.com/BrianV1981/aim-swarm)** — Legacy Python swarm factory.
 - **[claw95](https://github.com/BrianV1981/claw95)** — Archived early multi-agent `tmux` proof-of-concept ("Claw95 / Synapse").
 
