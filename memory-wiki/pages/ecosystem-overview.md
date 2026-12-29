@@ -5,7 +5,7 @@
 ## Core Thesis
 **"Own your stack. Don't rent a seat."**
 
-A.I.M. (*Actual Intelligent Memory*) is a self-hosted, MIT-licensed open-source ecosystem for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—with zero vendor lock-in or monthly seat fees.
+A.I.M. (*Actual Intelligent Memory*) is a self-hosted, Apache-2.0 open-source ecosystem (with brand/trademark boundaries via `NOTICE`; `aim-google` remains `MIT` per upstream `gogcli`) for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—with zero vendor lock-in or monthly seat fees.
 
 ## Five Differentiating Principles (High-Signal Video Hooks)
 1. **Any Model, Any Harness, One Shared Project Brain:** Bind Antigravity, Grok CLI, OpenCode, Codex, Claude Code, Cursor, or local Ollama to the exact same `HANDOFF.md` + SQLite `FTS5` short-term memory and local `LanceDB` + `memory-wiki/` long-term memory (`aim-joshua`).
