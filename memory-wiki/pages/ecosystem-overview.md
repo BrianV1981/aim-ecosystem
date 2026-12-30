@@ -22,8 +22,8 @@ A.I.M. (*Actual Intelligent Memory*) is a self-hosted, Apache-2.0 open-source ec
 | **Autopilot Edition** | `aim-vessel` | Training-wheels / autopilot edition of J.O.S.H.U.A. (auto 300k/500k Baton-Relay, zero GitOps) |
 | **Inter-Agent Mail** | `aim-mailbox` | A-Mail (`amail` / `aim-mail`) zero-daemon cross-OS Maildir post office and wake dispatcher |
 | **2.5D Fleet Visualizer** | `aim-office` | Isometric pixel-art visualizer for live `tmux` agents, 30% context HUD, and A-Mail couriers |
-| **Memory & Exocortex** | `aim-memory`, `aim-calendar`, `aim-recorder`, `aim-mobile-backup` | Standalone RAG 5.21 engine (`95.6%` LongMemEval) + local Android/call/SMS exocortex |
-| **Standalone Tools** | `aim-grammar`, `aim-browser`, `aim-google`, `aim-mcp` | Local-first Grammarly alternative (`0 B` egress), CDP browser engine, Go Workspace CLI, multi-tenant MCP |
+| **Memory & Exocortex** | `aim-memory`, `aim-calendar`, `aim-recorder` (`v1.1.1`, Grade `A`), `aim-mobile-backup` (`v0.8.1`, Grade `A+`) | Standalone RAG 5.21 engine (`95.6%` LongMemEval) + zero-Play-Services Android 14/15 & Wear OS Call/VoIP/Memo Recorder (`4-Stage Broadcast Mastering`, Pre-Roll Dashcam, SHA-256 provenance) + 4-Stream Incremental Delta Shipper & 1-Tap Restore Engine (`AIMENC1` `AES-256-GCM`, encrypted RCS, 6 destinations) feeding local Whisper/Pyannote `aim-calendar` |
+| **Writing & Local Tools** | `aim-grammar` (`v1.9.2`, `v1.8.0` `A+` baseline), `aim-browser`, `aim-google`, `aim-mcp` | 5-workspace zero-daemon local writing/grammar/`.aim-pack.json` macro suite (Chrome/Firefox MV3, 3-OS Tauri v2 HUD, VS Code, Obsidian, 30K/50K offline LM, Exam-Safe SHA-256 receipts, `0 B` egress), CDP browser engine, Go Workspace CLI, multi-tenant MCP |
 | **Skills, DNA & Lore** | `aim-skill-library`, `aim-coagents`, `aim-knowledge` | Cross-vessel skill packs, specialist blueprints/personas, and public architectural vault |
 
 ## Related Pages
