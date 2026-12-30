@@ -34,22 +34,36 @@ A.I.M. was built from five opposite first principles:
 
 ```mermaid
 flowchart TD
-    Browser["📱 Phone / Laptop Browser (Anywhere)"] -->|"3FA + WebAuthn + Optional AES-256-GCM E2EE"| Connect["🛸 AIM-Connect (#1 Daily Driver Cockpit)"]
-    Connect -->|"Live PTY + Fleet Control + Context-Bloat Telemetry"| Tmux["🖥️ Host Linux / WSL tmux Fleet"]
-    Dash["⌨️ aim-tmux-dashboard / aim-cron-dashboard"] --> Tmux
-    Office["🏢 aim-office (2.5D Pixel Visualizer - v1.0.1)"] -.->|"Read-Only Telemetry"| Connect
-    Tmux --> Harnesses["⚡ Swap Any Harness / Model Anytime (Grok · Antigravity · OpenCode · Codex · Claude · Local Ollama)"]
-    Harnesses --> Joshua["🧬 aim-joshua (Shared Repo Exoskeleton & SOPs)"]
-    Joshua --> ShortTerm["⚡ Shared Short-Term Memory (HANDOFF.md + SQLite FTS5 Sessions)"]
-    Joshua --> LongTerm["🧠 Shared Long-Term Memory (Project LanceDB MCP + memory-wiki/)"]
-    Joshua --> Vessel["🛟 aim-vessel (Autopilot Training-Wheels Edition — v0.1.0)"]
-    Joshua --> Tools["🧰 aim-skill-library · aim-mailbox · aim-coagents · aim-browser · aim-google"]
-    Grammar["✍️ aim-grammar v1.9.2 (Browser MV3 · 3-OS Tauri HUD · VS Code · Obsidian — 0 B WAN)"] -.->|"Local Writing Sovereignty"| Browser
-    AimMD["📓 aim-md v0.4.0 (Local Markdown, .canvas, Sync & Publish OS + aim-md-mcp)"] <-->|"Plain .md Vaults & LanceDB"| LongTerm
-    Recorder["🎙️ aim-recorder v1.1.1 (+ Wear OS :wear)"] -->|"Cert-Pinned IPC + Schema v2.1 .props"| MobileBackup["📦 aim-mobile-backup v0.8.1 (4-Stream Delta & AIMENC1 Restore)"]
-    MobileBackup -->|"Two-Phase SHA-256 ACK (or WebDAV / S3 / PKCE Clouds)"| Calendar["📅 aim-calendar v1.4.0 (Whisper · Vision · Email · GCal · Web UI · MCP)"]
-    Calendar --> LongTerm
-    Calendar -.->|"Daily Notes & Audio Sidecars"| AimMD
+    subgraph Fleet["🤖 AI Agent Fleet & Shared Project Memory (Shipped)"]
+        Browser["📱 Phone / Laptop Browser (Anywhere)"] -->|"3FA + WebAuthn + Optional AES-256-GCM E2EE"| Connect["🛸 aim-connect v2.0.2 (Chat View · Raw Term · Co-Pilot Browser · Monaco IDE · TTS)"]
+        Connect -->|"Live PTY · Exact Session Restore · A-Mail Dispatch"| Tmux["🖥️ Host Linux / WSL tmux Fleet"]
+        Dash["⌨️ aim-tmux-dashboard / aim-cron-dashboard"] --> Tmux
+        Tmux --> Harnesses["⚡ Swap Any CLI Harness / Model (Antigravity · Grok · OpenCode · Codex · Claude · Ollama)"]
+        Harnesses <-->|"Lock-Free Maildir · 13 Cross-OS Wake Drivers"| AMail["✉️ aim-mailbox / A-Mail (amail — Inter-Agent Mail & Wake Bus)"]
+        Tmux -.->|"Read-Only Status"| Office["🏢 aim-office v1.0.1 (2.5D Pixel Visualizer · Deep-Links to aim-connect)"]
+        AMail -.->|"Read-Only Courier Feed"| Office
+        Harnesses --> Joshua["🧬 aim-joshua v1.8.0 (Repo Exoskeleton · GitOps Worktrees · Blackbox Vault)"]
+        Joshua --> ShortTerm["⚡ Shared Short-Term Memory (HANDOFF.md + SQLite FTS5 Sessions)"]
+        Joshua --> LongTerm["🧠 Shared Project Memory (Per-Project LanceDB MCP + memory-wiki/)"]
+        Joshua --> Tools["🧰 aim-skill-library · aim-coagents · aim-browser · aim-google · aim-flight-recorder"]
+    end
+
+    subgraph SovereignDesktop["✍️ Sovereign Desktop Writing & Knowledge OS (Shipped)"]
+        Grammar["✍️ aim-grammar v1.9.2 (Chrome/Firefox MV3 · 3-OS Tauri HUD · VS Code · Obsidian — 0 B WAN)"]
+        AimMD["📓 aim-md v0.4.0 (CodeMirror 6 PWA · Tauri v2 · .canvas · $0 QR E2EE Sync & Publish)"]
+    end
+
+    subgraph MobileExocortex["📱 Sovereign Android & Personal Exocortex (Shipped)"]
+        Recorder["🎙️ aim-recorder v1.1.1 (+ Wear OS :wear)"] -->|"Cert-Pinned IPC + Schema v2.1 .props"| MobileBackup["📦 aim-mobile-backup v0.8.1 (4-Stream Delta & 1-Tap Restore)"]
+        MobileBackup -->|"Two-Phase SHA-256 ACK (LAN / Tailscale / CF)"| Calendar["📅 aim-calendar v1.4.0 (:8765 Receiver · Whisper/Pyannote · Vision · Email · GCal · :8766 Web UI)"]
+        Calendar --> CalBrain["🗄️ Personal Exocortex (talker_cartridge.lance + YYYY-MM-DD.md Daily Notes)"]
+    end
+
+    Grammar -.->|"Local Writing Sovereignty"| Browser
+    AimMD -.->|"Opens Plain .md Vaults"| LongTerm
+    CalBrain -.->|"Daily Notes & Audio Sidecars"| AimMD
+    AimMD -->|"aim-md-mcp (12 Tools)"| Harnesses
+    Calendar -->|"Scoped MCP :8767 (7 Tools)"| Harnesses
 ```
 
 ### 🤖 The Combined Endgame: A Self-Hosted, Model-Agnostic "Grok Bot"
@@ -164,14 +178,14 @@ If you only look at one repository in this ecosystem, start with **[aim-connect]
 
 > **Version:** `v0.4.0` (`main @ 14eb0ba`; code @ `1d406a6`; GitHub Release `v0.4.0` live + post-release `#16`–`#19` merged on `main`) · **Status:** `🟢 Production Knowledge OS` · **Internal Audit:** `Grade A (Pass 2, 38/38 findings closed; 109/109 automated tests: 76 pytest + 28 Vitest + 5 Cargo; multi-OS CI 5/5 green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Free E2EE Sync & Static Publish Forever)
 
-**[aim-md](https://github.com/BrianV1981/aim-md)** is a 100% open-source, paywall-free, local-first Markdown, Calendar, and AI-Native Knowledge OS engineered to replace closed-source Obsidian across Windows, Linux, macOS, Android, and iOS. Built from an empirical scan of `12,353` community plugins, `aim-md` keeps **100% drop-in plain `.md` and JSON Canvas 1.0 (`.canvas`) fidelity** (opening existing Obsidian vaults, `aim-calendar` `YYYY-MM-DD.md` Daily Notes, and repo `memory-wiki/` folders with zero migration) while baking the highest-demand workflows natively into audited core code—with **zero unsandboxed third-party JavaScript execution** and **`$0` built-in E2EE sync and static web publishing**.
+**[aim-md](https://github.com/BrianV1981/aim-md)** is a 100% open-source, paywall-free, local-first Markdown, Calendar, and AI-Native Knowledge OS engineered to replace closed-source Obsidian across Windows, Linux, and macOS (native Tauri v2 desktop) plus Android and iOS (installable offline-capable PWA). Built from an empirical scan of `12,353` community plugins, `aim-md` keeps **100% drop-in plain `.md` and JSON Canvas 1.0 (`.canvas`) fidelity** (opening existing Obsidian vaults, `aim-calendar` `YYYY-MM-DD.md` Daily Notes, and repo `memory-wiki/` folders with zero migration) while baking the highest-demand workflows natively into audited core code—with **zero unsandboxed third-party JavaScript execution** and **`$0` built-in E2EE sync and static web publishing**.
 
 ### What Works Today (`v0.4.0` + `#16`–`#19`)
 - **CodeMirror 6 Live-Preview, `.canvas` Visual Boards & GFM Spreadsheet Formulas:** FastAPI multi-vault daemon + air-gapped React/Vite/CodeMirror 6 PWA (6 canonical `aim-grammar` themes, self-hosted `.woff2` fonts, `0` CDN pings) + thin `~10 MB` **Tauri v2** desktop wrapper. Supports `[[wikilinks]]`, `![[embeds]]` (media, note transclusion, interactive JSON Canvas 1.0 `.canvas` pan/zoom boards), YAML frontmatter, interactive GFM tables with **visual grid editing, column sorting & zero-`eval()` spreadsheet formulas** (`=SUM`, `=AVG`, `=MIN`, `=MAX`, `=COUNT`, `=ROUND`), and atomic SHA-256 ETag concurrency (`409` protection + OS advisory file locks).
 - **Daily / Weekly / Monthly Periodic Rollups, Native Dataview & Kanban:** First-class `YYYY-MM-DD.md` Daily Notes plus **ISO-8601 Weekly (`YYYY-Www.md`) and Monthly (`YYYY-MM.md`) Periodic Notes** with idempotent `<!-- aim-rollup:start/end -->` task/link/tag aggregation, native zero-JS `aim-query` YAML and Obsidian `dataview` (`TABLE`, `LIST`, `TASK`) blocks, vault-wide task rollups, and `## Column` / `- [ ] Card` Markdown Kanban boards.
 - **Native A.I.M. Ecosystem Media Bridge & `AIMENC1` Wire Compatibility:** Plays `aim-recorder` (`.m4a`/`.ogg`/`.opus`/`.flac`/`.mp3`/`.wav`) recordings inline via HTTP `206` byte-range streaming with clickable Schema v2.1 `.props/<stem>.json` timestamp bookmarks, `.props/media/*.jpg` evidence photos, GPS geotags, SHA-256 provenance chain verification, and `aim-mobile-backup` MMS photo strips—sharing byte-for-byte `AIMENC1` (`41`-byte AAD) encryption envelope compatibility with `aim-mobile-backup`.
 - **Zero-Paywall Multi-Device E2EE Sync (`aimpair1:` QR) & Free Static Site Publisher (`$0` Forever):** Effortless 1-click **`aimpair1:` + offline SVG QR pairing**, OS Keyring credential storage, background Auto-Sync, and **LAN / Tailscale Direct Peer**, **WebDAV**, **S3 / Cloudflare R2 / Backblaze B2 (AWS SigV4)**, and **Git** transports with `diff3` 3-way line merging, PWA IndexedDB offline draft queuing, and optional `AIMENC1` AES-256-GCM E2EE—plus **`aim-md publish`** 6-theme static HTML site export with XSS-safe search & graph replacing `$8–$10/mo` paid publish tiers.
-- **AI-Native Shared Brain & Cockpit UX:** Built-in **LanceDB hybrid semantic + SQLite FTS5 search**, containment-guarded **`aim-md-mcp` stdio MCP server (`12` tools + `--read-only` mode)** for every A.I.M. CLI harness, Zero-Trust AI Vault Copilot (`Ollama` / `aim-vault` capability leases / OS Keyring — zero plaintext `.env` sprawl), **game-style HUD Edit/Lock layout mode** (`Balanced Cockpit`, `Zen Writer`, `Architect Wide`, `Southpaw Mirrored`), built-in searchable `USER_GUIDE.md`, and cross-OS **`FolderNavigator`** directory picker for vault mounting & publishing.
+- **AI-Native Shared Brain & Cockpit UX:** Built-in **LanceDB hybrid semantic + SQLite FTS5 search**, containment-guarded **`aim-md-mcp` stdio MCP server (`12` tools + `--read-only` mode)** for every A.I.M. CLI harness, Zero-Trust AI Vault Copilot (`Ollama` / OS Keyring / optional capability-proxy env leases — zero plaintext `.env` sprawl), **game-style HUD Edit/Lock layout mode** (`Balanced Cockpit`, `Zen Writer`, `Architect Wide`, `Southpaw Mirrored`), built-in searchable `USER_GUIDE.md`, and cross-OS **`FolderNavigator`** directory picker for vault mounting & publishing.
 
 ### How `aim-md` Compares to Obsidian & Open-Source Note Platforms
 
@@ -194,9 +208,11 @@ Play Store call recorders force broken 2-APK helper workarounds, narrowband `8 k
 flowchart LR
     Watch["⌚ Wear OS Companion (:wear)\nOffline AAC-LC + Quick Tile"] -->|"FOSS Bluetooth RFCOMM\n(CRC-32 :wear-protocol)"| Rec["🎙️ aim-recorder v1.1.1\nCall/VoIP 4-Stage Mastering\nPre-Roll Dashcam + Schema v2.1 .props"]
     Rec -->|"RSA-4096 X.509 Cert-Pinned IPC\nACTION_RECORDING_FINALIZED"| Mob["📦 aim-mobile-backup v0.8.1\n4-Stream Incremental Delta Shipper\nSMS · Raw Binary MMS/RCS · Calls · 7-Source Audio"]
-    Mob -->|"Optional AIMENC1 AES-256-GCM\n(210k PBKDF2 · 41B AAD)"| Targets["🌐 6 Pluggable Destinations\n1. aim-calendar HTTP :8765 (4s LAN->Tailscale/CF)\n2. WebDAV · 3. S3/R2 SigV4 · 4-6. PKCE Drive/Dropbox/OneDrive"]
-    Targets -->|"Local GPU Whisper large-v3\n+ Pyannote Diarization"| Cal["📅 aim-calendar v1.4.0 -> 🧠 LanceDB & 📓 aim-md Daily Notes"]
-    Targets -.->|"1-Tap Chronological Restore\n(Oldest->Newest · Additive Dedup)"| Mob
+    Mob -->|"Two-Phase SHA-256 ACK\n(4s LAN -> Tailscale / CF)"| Cal["📅 aim-calendar v1.4.0 (:8765)\nLocal Whisper large-v3 + Pyannote\nVision · Email · GCal · LanceDB"]
+    Mob -->|"Optional AIMENC1 AES-256-GCM\n(210k PBKDF2 · 41B AAD)"| Cloud["☁️ Standalone Storage Targets\nWebDAV · S3/R2 SigV4\nPKCE Drive / Dropbox / OneDrive"]
+    Cal -.->|"Daily Notes & Audio Sidecars"| MD["📓 aim-md v0.4.0 (Plain .md Vaults)"]
+    Cal -.->|"1-Tap Chronological Restore"| Mob
+    Cloud -.->|"1-Tap Encrypted Cloud Restore"| Mob
 ```
 
 ### 🎙️ [A.I.M. Recorder (`com.aim.recorder`)](https://github.com/BrianV1981/aim-recorder)
