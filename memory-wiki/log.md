@@ -18,3 +18,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 
 ## [2026-12-30] update | Flowchart Product-Truth Audit (`#8`)
 - Audited both Mermaid diagrams and flagship copy in [README.md](../README.md) (`3805581`, Closes `#8`) to strip all unbuilt/roadmap/early-scaffold items from production architecture flows: elevated shipped A-Mail (`aim-mailbox`) as the inter-agent bus, removed `aim-vessel` (`v0.1.0` early scaffold) and unshipped `aim-connect` roadmap menus from production arrows, corrected `aim-office` read-only telemetry sources (`tmux` + A-Mail), separated per-project `aim-joshua` LanceDB from personal `aim-calendar` `talker_cartridge.lance` & `aim-md-mcp` / `:8767` MCP boundaries, separated `aim-calendar :8765` from standalone WebDAV/S3/PKCE targets in the Android diagram, and clarified `aim-md` PWA mobile + removed unbuilt `aim-vault` reference.
+
+## [2026-12-30] update | Ecosystem Trim (`#9`) & GitHub About / Topics Sweep (25/25 Repos)
+- Removed `aim-aerospace-benchmark` and `aim-benchmark-oracle` from [README.md](../README.md) (`943914b`, Closes `#9`, updating active repo count to `24`).
+- Audited and updated GitHub About metadata (`description`, `homepage`, and `topics`) across all `25` public repositories (`aim-ecosystem` + `24` active projects): populated `6` previously blank descriptions and `17` previously empty topic lists, linked live demos/PyPI homepages (`aim-connect`, `aim-calendar`, `aim-joshua`, `aim-mailbox`) + ecosystem hub links, and unified all `25/25` repos under the `aim-ecosystem` GitHub topic.
