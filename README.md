@@ -5,12 +5,16 @@
 [![License: Apache-2.0](https://img.shields.io/badge/Core_Stack-Apache_2.0-blue.svg)](LICENSE)
 [![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Daily_Driver-AIM--Connect_v2.0.2-00d4ff.svg)](https://github.com/BrianV1981/aim-connect)
 [![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.8.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua)
-[![Versions Synced](https://img.shields.io/badge/Versions_Synced-2026--12--28-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
+[![Writing Suite: AIM Grammar](https://img.shields.io/badge/Writing_Suite-AIM_Grammar_v1.9.2-00ffa3.svg)](https://github.com/BrianV1981/aim-grammar)
+[![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
+[![Versions Synced](https://img.shields.io/badge/Versions_Synced-2026--12--30-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
 
-**A.I.M. (*Actual Intelligent Memory*)** is a self-hosted, open-source software ecosystem for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—where **every model and every CLI/IDE harness shares the exact same short-term and long-term project memory (`LanceDB` + `memory-wiki/` + `HANDOFF.md`)** with zero SaaS seat fees or vendor lock-in.
+**A.I.M. (*Actual Intelligent Memory*)** is a self-hosted, open-source software ecosystem for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—where **every model and every CLI/IDE harness shares the exact same short-term and long-term project memory (`LanceDB` + `memory-wiki/` + `HANDOFF.md`)**, alongside sovereign local-first desktop writing (**`aim-grammar`**) and Play-Services-free Android personal exocortex tools (**`aim-recorder`** + **`aim-mobile-backup`**), with zero SaaS seat fees or vendor lock-in.
 
 > [!IMPORTANT]
-> **Radical Product-Truth Policy (Work in Progress):** This ecosystem is built in the trenches by a working operator to run real daily businesses—not by a VC-funded marketing team. Every repository below carries its **actual build maturity and internal `aim-auditor` grade**. Core tools (`aim-connect`, `aim-joshua`, `aim-mailbox`, `aim-memory`, `aim-office`, `aim-skill-library`) are audited Grade `A` / `A+` releases, partial multi-phase tools (`aim-calendar`) explicitly call out what is unbuilt, and retired/unbuilt specs (`aim-boardroom`, `aim-chalkboard`) are archived below; inter-agent messaging is standardized on A-Mail (`amail` / `aim-mail`). Nothing here pretends to be finished when it isn't.
+> **Radical Product-Truth Policy (Work in Progress):** This ecosystem is built in the trenches by a working operator to run real daily businesses—not by a VC-funded marketing team. Every repository below carries its **actual build maturity and internal `aim-auditor` grade**. Core tools (`aim-connect`, `aim-joshua`, `aim-mailbox`, `aim-memory`, `aim-office`, `aim-skill-library`, `aim-recorder`, `aim-mobile-backup`, and `aim-grammar` `v1.8.0` baseline / `v1.9.2` on `main`) are audited Grade `A` / `A+` releases, partial multi-phase tools (`aim-calendar`) explicitly call out what is unbuilt, and retired/unbuilt specs (`aim-boardroom`, `aim-chalkboard`) are archived below; inter-agent messaging is standardized on A-Mail (`amail` / `aim-mail`). Nothing here pretends to be finished when it isn't.
+
+**Quick Navigation:** [Why A.I.M.](#-why-this-ecosystem-exists-the-engineering-logic) · [AIM-Connect](#-1-flagship-daily-driver-aim-connect) · [J.O.S.H.U.A.](#-core-exoskeleton-joshua-aim-joshua) · [AIM Grammar](#-sovereign-writing--local-ai-suite-aim-grammar) · [Android Exocortex (`aim-recorder` + `aim-mobile-backup`)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup) · [Full Tool Catalog](#-active-ecosystem-tools-honest-status--comparisons)
 
 ---
 
@@ -39,7 +43,11 @@ flowchart TD
     Joshua --> ShortTerm["⚡ Shared Short-Term Memory (HANDOFF.md + SQLite FTS5 Sessions)"]
     Joshua --> LongTerm["🧠 Shared Long-Term Memory (Project LanceDB MCP + memory-wiki/)"]
     Joshua --> Vessel["🛟 aim-vessel (Autopilot Training-Wheels Edition — v0.1.0)"]
-    Joshua --> Tools["🧰 aim-skill-library · aim-mailbox · aim-coagents · aim-browser · aim-google · aim-calendar"]
+    Joshua --> Tools["🧰 aim-skill-library · aim-mailbox · aim-coagents · aim-browser · aim-google"]
+    Grammar["✍️ aim-grammar v1.9.2 (Browser MV3 · 3-OS Tauri HUD · VS Code · Obsidian — 0 B WAN)"] -.->|"Local Writing Sovereignty"| Browser
+    Recorder["🎙️ aim-recorder v1.1.1 (+ Wear OS :wear)"] -->|"Cert-Pinned IPC + Schema v2.1 .props"| MobileBackup["📦 aim-mobile-backup v0.8.1 (4-Stream Delta & AIMENC1 Restore)"]
+    MobileBackup -->|"Two-Phase SHA-256 ACK (or WebDAV / S3 / PKCE Clouds)"| Calendar["📅 aim-calendar v1.4.0 (Local Whisper large-v3 + Pyannote)"]
+    Calendar --> LongTerm
 ```
 
 ### 🤖 The Combined Endgame: A Self-Hosted, Model-Agnostic "Grok Bot"
@@ -119,9 +127,89 @@ If you only look at one repository in this ecosystem, start with **[aim-connect]
 
 ---
 
+## ✍️ Sovereign Writing & Local AI Suite: [AIM Grammar](https://github.com/BrianV1981/aim-grammar)
+
+> **Version:** `v1.9.2` (`main @ 9836a06`; code @ `ef050ad`; `v1.8.0` live GitHub Release w/ `13/13` assets) · **Status:** `🟢 Daily Driver (5-Workspace Monorepo)` · **Internal Audit:** `Grade A+ Certified Baseline @ v1.8.0 (Pass 25, 32/32 findings closed; v1.9.2 adds #84–#88 with 164/164 Vitest + 6/6 Rust + 5-engine & 5-round Chaos E2E + CI & 3/3 OS Desktop HUD green — Pass 26 delta audit & v1.9.2 tag queued)` · **License:** `Apache-2.0` · **Cost:** `$0` (`0 B` Verified External Egress)
+
+**[aim-grammar](https://github.com/BrianV1981/aim-grammar)** brings the A.I.M. sovereignty thesis ("Own your stack. Don't rent a seat. Keep sovereignty over your mind and the words it produces.") to everyday writing across your browser, desktop, and code editors. Most writing assistants stream every draft keystroke to proprietary clouds behind `$120–$360/yr` paywalls; AIM Grammar runs **Zero-Daemon-by-default** on your own hardware—**zero accounts, zero sign-in, zero paywalls, and `0 B` Chrome DevTools Protocol (CDP)-verified external egress**—while setting the unified 6-theme **Emerald Matrix V4** visual design system shared across the A.I.M. mobile and desktop suite.
+
+### What Works Today (`v1.9.2`)
+- **Zero-Daemon Tier 0 Offline Core & Keyboard-Physics Solver (`4.30 ms` Median, `0 B` WAN):** Combines **Harper Rust → WebAssembly** (5 English dialects + 40+ deterministic rules) with a **`177.8 KB` gzipped 30,000-unigram + 50,000-bigram quantized offline language model** (compiled strictly from commercial-permissive AllenAI C4 `ODC-BY-1.0` + CoEdIT `Apache-2.0`, `<0.001 ms` `O(log N)` LEB128 lookup), a 3-wave **Wheel-of-Fortune** anchor-first iterative solver, and deterministic **Keyboard-Physics Healers** (`±1` space-shift `nee dto → need to`, contraction semicolon `it';s → it's`, stray punctuation `comp;laints`, merged words `Thankyou → Thank you`, and mobile thumb-typos). Syntax-aware masking protects code blocks, CLI `--flags`, URLs, and `AcronymPascalCase` (**`40/40` Do-No-Harm**, **`0/10` code corruptions**), while incremental paragraph LRU linting cuts 5,000-word edits by **`29.4×`** (`225.52 ms → 7.68 ms`).
+- **5 Writing Surfaces & Framework-Safe Rich-Editor Bridge:** Ships from one monorepo to **Chromium (Chrome/Brave/Edge)** & **Firefox MV3** extensions, a compiled 3-OS **Tauri v2 System-Wide Desktop Hotkey HUD (`Alt+Shift+G`)** (`.deb`, `.exe`/`.msi`, `.dmg`, pre-warmed offline WASM `17–39 ms`, `0 B` WAN), **VS Code (`.vsix`)**, and **Obsidian**. Features an **Inside Bottom-Right Smart-Shrink capsule** (auto-shrinks to a `12 px` dot when text approaches the corner + 7 drag-to-dock snap zones persisted per domain) and a **Draft.js / Lexical / Slate / ProseMirror framework-safe bridge** (`selectionchange` + synthetic paste/execCommand, forbidding raw DOM text-node mutations) proven by a **5-round adversarial Playwright Chaos Torture Suite**.
+- **Zero-Daemon In-Browser Neural AI & System-One Calibrated Router:** Works offline without Ollama via **Tier 1 Chrome Gemini Nano** and **Tier 2 in-browser WASM neural GEC** (`CoEdIT-Small` `53.68` GLEU+ / `52.31` F₀.₅ @ `173.5 ms`, `0 B` post-cache; `T5-Base` `64.81` / `77.24`) + WebGPU SLMs (`SmolLM2-360M` / `Qwen2.5-0.5B`). Optionally connects to loopback **`llama.cpp` (`:8080/v1`)**, **LM Studio (`:1234/v1`)**, **Ollama (`d1:3b`)**, or BYOK via the **System-One Decision Router**—escalating only ambiguous sentences (`30%`) to reach **`65.22` Live Hybrid F₀.₅** with **`-55.8%` fewer false positives**, **`18.5×` faster median latency** than always-on LLM editing, and **`97.3%` Voice Jaccard** retention.
+- **Declarative `.aim-pack.json` Plugins, Writing Mastery & Multilingual Packs:** Zero-JS `.aim-pack.json` plugins bundle custom **`/slash` macros**, **dictionaries**, and ReDoS-safe **style rules** (1-click export from Settings + automatic `.aim-grammar.pack.json` repo discovery in VS Code, Obsidian, and the Desktop HUD). Designed to *teach* rather than create dependency: **Tutor Mode (`Alt+Shift+M`)**, private Mistake Ledger, 60-second drills, spaced-repetition rule graduation, lazy-loaded offline **Spanish (`es`) / French (`fr`) / German (`de`)** packs (`11.4 KB` total), double-click Micro-Thesaurus, `Alt+Click` Living Language Slang Decoder, **Anti-AI-Slop Shield (`27/27`)**, and an offline **Humanity Cadence Meter**.
+- **Verifiable Privacy Firewall, Exam-Safe Receipts & Voluntary Zero-PII Typo Sharing:** Every outbound code path (`7/7`) is metered by a live UTF-8 byte firewall; **Academic Exam-Safe Lock** hard-locks all generative endpoints off and exports a tamper-evident **SHA-256 Zero-AI Proof Receipt (`VERIFIED_ZERO_AI`)**. Local Active Learning (`Wrong / Type my own fix`, `Keep my word`, inline `⚑ Report Issue` queue) stays strictly on-device, with an optional, strictly scrubbed **Voluntary Zero-PII Typo Sharing** checklist (drops all sentences, URLs, proper nouns, digits, timestamps, and personal dictionary words before manual review).
+
+> [!NOTE]
+> **Honest Limitations (`aim-grammar`):** Non-English coverage currently spans English (5 dialects) plus opt-in offline Spanish, French, and German packs—mature 30+-language suites still offer deeper non-English morphology. Dedicated mobile IME keyboards and native MS Word/Scrivener add-ins are not yet built (desktop coverage outside browsers runs via the compiled Tauri v2 `Alt+Shift+G` Hotkey HUD).
+
+### How `aim-grammar` Compares to Cloud & Built-In Alternatives
+
+| Capability | **AIM Grammar (`v1.9.2`, Apache-2.0)** | **Typical Cloud Grammar SaaS (`$120–$360/yr`)** | **LanguageTool Cloud (Free API)** | **Built-In Browser Spellcheck** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Price & Account Requirement** | **`$0` forever · Zero accounts / zero sign-in** | `$10–$30/mo` paywalls · Account required | Freemium (`100/100` upsells on free API) | Free · None |
+| **External Keylogging / Egress** | **`0 B` verified (CDP audit + 7/7 UTF-8 firewall)** | Streams every draft keystroke to cloud | `10,851 B` / 100 calls (cloud endpoint) | Local OS dictionary only |
+| **Measured JFLEG Accuracy (50-sent stride)** | **`51.79` GLEU+ / `54.51` F₀.₅** (Tier 0 @ `4.30 ms`) · **`65.22` F₀.₅** (Live Hybrid S1→S2) | Proprietary cloud models (unreproducible offline) | `50.57` GLEU+ / `51.42` F₀.₅ (`206.31 ms` RTT) | Basic single-word spelling |
+| **Developer Code & CLI Masking** | **`0/10` code corruptions (`40/40` Do-No-Harm)** | Frequent false positives on flags/identifiers | `11` FPs (`5/10` code prompts corrupted) | Flags code, flags & paths |
+| **Offline / Airplane-Mode Survival** | **`100%` (Core + cached neural + local AI)** | Degrades or fails offline | `0%` Cloud (self-host JVM server required) | Single-word squiggles only |
+| **Custom Plugins & `/slash` Macros** | **Zero-JS `.aim-pack.json` (rules + dictionary + macros)** | Style guides gated behind Enterprise seats | Custom rules gated to paid/self-host | Flat custom word list only |
+| **Academic Integrity & Pedagogy** | **Exam-Safe SHA-256 Zero-AI Receipt + Tutor Mode + Drills** | Cloud AI blurs authorship; auto-click fixes | None | None |
+| **Multi-Surface Coverage** | **Chrome/Brave/Edge, Firefox, 3-OS Desktop HUD, VS Code, Obsidian** | Proprietary web/desktop apps | Browser & web editor | Browser only |
+
+---
+
+## 📱 Sovereign Android Exocortex: [A.I.M. Recorder](https://github.com/BrianV1981/aim-recorder) + [A.I.M. Mobile Backup](https://github.com/BrianV1981/aim-mobile-backup)
+
+Play Store call recorders force broken 2-APK helper workarounds, narrowband `8 kHz .amr` audio, ad trackers, and `$10–$240/yr` paywalls, while legacy Android backup apps dump `12–36+ GB` monolithic Base64 XML files, silently drop Android 14/15 encrypted 1-on-1 RCS chats, and depend on Google Play Services. **[aim-recorder](https://github.com/BrianV1981/aim-recorder)** and **[aim-mobile-backup](https://github.com/BrianV1981/aim-mobile-backup)** are 100% Kotlin + Jetpack Compose (`API 24–36`), **zero-Play-Services, zero-ad, Apache-2.0** companion apps sharing the canonical 6-theme Emerald Matrix UI. Each works **100% standalone** (local disk, WebDAV, S3/R2, or PKCE clouds) or **interlocked end-to-end** with **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** for `$0/month` unlimited Whisper `large-v3` + Pyannote speaker diarization and shared LanceDB recall.
+
+```mermaid
+flowchart LR
+    Watch["⌚ Wear OS Companion (:wear)\nOffline AAC-LC + Quick Tile"] -->|"FOSS Bluetooth RFCOMM\n(CRC-32 :wear-protocol)"| Rec["🎙️ aim-recorder v1.1.1\nCall/VoIP 4-Stage Mastering\nPre-Roll Dashcam + Schema v2.1 .props"]
+    Rec -->|"RSA-4096 X.509 Cert-Pinned IPC\nACTION_RECORDING_FINALIZED"| Mob["📦 aim-mobile-backup v0.8.1\n4-Stream Incremental Delta Shipper\nSMS · Raw Binary MMS/RCS · Calls · 7-Source Audio"]
+    Mob -->|"Optional AIMENC1 AES-256-GCM\n(210k PBKDF2 · 41B AAD)"| Targets["🌐 6 Pluggable Destinations\n1. aim-calendar HTTP :8765 (4s LAN->Tailscale/CF)\n2. WebDAV · 3. S3/R2 SigV4 · 4-6. PKCE Drive/Dropbox/OneDrive"]
+    Targets -->|"Local GPU Whisper large-v3\n+ Pyannote Diarization"| Cal["📅 aim-calendar -> 🧠 Shared LanceDB & Daily Notes"]
+    Targets -.->|"1-Tap Chronological Restore\n(Oldest->Newest · Additive Dedup)"| Mob
+```
+
+### 🎙️ [A.I.M. Recorder (`com.aim.recorder`)](https://github.com/BrianV1981/aim-recorder)
+
+> **Version:** `v1.1.1` (`main @ 4aa2160`; production-signed RSA-4096 Phone + Wear OS GitHub Releases live) · **Status:** `🟢 Daily Driver (Production Galaxy S23 Fleet Verified)` · **Internal Audit:** `Grade A (Pass 2, 11/11 findings closed; 101/101 pure-JVM tests across :app [94] / :wear [5] / :wear-protocol [2]; Android CI & lintVitalRelease green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Zero Ads · Zero Play Services)
+
+#### What Works Today (`v1.1.1`)
+- **Single-APK Call, VoIP & Multi-Codec Pro Audio:** Native `AimCallListenerService` (`TYPE_WINDOW_STATE_CHANGED` only, `canRetrieveWindowContent=false` — no split 2-APK Play Store Helper hack), VoIP detection, post-hangup `CallLog` caller-ID enrichment, USB-C/Bluetooth external mic routing, and multi-codec capture: locked default **`AAC-LC (.m4a @ 48 kbps / 32 kHz)`**, **`Opus (.ogg @ 24k)`**, and pure-Kotlin **RFC 9639 lossless `FLAC (.flac)`**.
+- **4-Stage Broadcast Call Mastering & Studio DSP:** Clean linear `80 Hz` high-pass call capture feeds a post-hangup **ITU-R BS.1770 K-weighted bilateral turn balancer (`-19.5 LUFS`, SNR-guarded)**, dynamic `1.65 kHz` spectral-tilt EQ, and a pure-JVM `512`-pt Wiener denoiser—empirically recovering **`+12.8%–13.9%` more diarized Whisper/Pyannote words** than narrowband `8 kHz .amr`—paired with a real-time `+14 dB` Studio Memo AGC and pure-JVM Silence Skipping VAD.
+- **Non-Destructive Studio Editor & Pre-Roll "Audio Dashcam":** Zero-FFmpeg `MediaExtractor`/`MediaCodec` **Trim, Cut Middle & Multi-Clip Splice** (`15 ms` crossfade, exact `bookmarks[]` offset remapping, `derived_from_sha256` lineage & Vault inheritance), plus a **`30s / 60s / 180s` circular PCM-16 RAM Pre-Roll buffer** (`0` flash wear until Save, seamless call preemption).
+- **Wear OS Companion (`:wear` + `:wear-protocol`):** Standalone offline wrist recorder (`AAC-LC 48k` + atomic offline transfer queue), ProtoLayout Quick Tile, and live phone-call remote over 100% FOSS Bluetooth RFCOMM with CRC-32 framing and Android 14/15 auto-reconnect.
+- **Field Evidence, Instant Triggers & Zero-Trust Provenance:** Shake-to-Mark haptic bookmarks, `1×1` & `4×1` 6-theme Home Widgets, Quick Tile, opt-in token-guarded Automation Intent API (Tasker, MacroDroid, BT buttons, Android Auto), opt-in one-shot GPS geotagging (`Schema v2.1`), timestamped `.props/media/*.jpg` job-site evidence photos, local `BiometricPrompt` App & Private Vault lock (`ON_STOP` auto-re-lock), **SHA-256 tamper-evident provenance hash chain + signed deletion tombstones**, hardware `AndroidKeyStore` (`aimks1:`), standalone fail-closed `AES-256-GCM` WebDAV/S3 export, plus Obtainium JSON and F-Droid reproducible Fastlane metadata.
+
+### 📦 [A.I.M. Mobile Backup (`com.aim.mobilebackup`)](https://github.com/BrianV1981/aim-mobile-backup)
+
+> **Version:** `v0.8.1` (`main @ de8af21`; `3.01 MB` R8-shrunk RSA-4096 signed GitHub Release live) · **Status:** `🟢 Daily Driver (Production Galaxy S23 Fleet Verified)` · **Internal Audit:** `Grade A+ Certified (Pass 4, 11/11 findings closed; 103/103 pure-JVM + headless Robolectric SDK 34 tests across 29 suites; Android CI green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Zero Ads · Zero Play Services)
+
+#### What Works Today (`v0.8.1`)
+- **4-Stream Incremental Delta Shipper (`~5–30 MB/day`, `0 B` Idle):** Replaces `12–36+ GB` nightly Base64 XML dumps (empirically reclaimed **`36.80 GB`** on a live production Galaxy S23) by streaming compact, SHA-256-verified Delta ZIPs covering **SMS** (`-5m` overlap), **raw binary MMS** (`0%` Base64, `O(1)` heap, configurable `40 / 80 / 120 MB` auto-chunking for tunnel limits), **Call Logs** (defeating Android's rolling 2,000-call OS cap), and a **7-Source Universal Audio Hub**.
+- **Android 14/15 Encrypted 1-on-1 RCS & Cert-Pinned Recorder IPC:** Unlocks background capture of Android 14/15 Restricted 1-on-1 RCS via a one-time ADB `READ_RESTRICTED_MESSAGES` grant (Google Messages remains your default SMS app with RCS ON) plus a 1-tap temporary `ROLE_SMS` fallback. Stream 4 natively pairs with **`aim-recorder`** via OS sender verification (`API 34+ sentFromPackage`) + **RSA-4096 X.509 certificate SHA-256 pinning** (bundling `.m4a`/`.ogg`/`.flac` + Schema v2.1 `.props` & evidence photos) alongside Talker ACR, Cube ACR, Samsung Call, ACR Phone, Voice Recorder, and Custom SAF.
+- **6 Pluggable Destinations & Automatic Failover (Zero Play Services):** Ships to self-hosted **`aim-calendar` (`:8765`)** with `4s` Home LAN → Tailscale / Cloudflare Tunnel failover (`CF-Access` headers + 1-tap TOFU SPKI TLS pinning + CIDR-scoped anti-downgrade transport policy), pure-OkHttp **WebDAV** (Nextcloud/Synology), **AWS SigV4 S3 / Cloudflare R2 / MinIO / B2**, and **pure-REST RFC 7636 OAuth 2.0 PKCE** for **Google Drive, Dropbox & OneDrive** with zero `com.google.android.gms` dependencies.
+- **Two-Phase SHA-256 ACK, `AIMENC1` Cryptography & Zero-Deletion Policy:** Watermarks advance *only* after verified `HTTP 200` SHA-256 confirmation, scratch staging wipes cleanly in `finally` blocks, and handset originals are never deleted. Optional streaming **`AIMENC1` `AES-256-GCM`** (`210,000`-iteration PBKDF2-HMAC-SHA256, 41-byte authenticated AAD header) encrypts bundles client-side before upload, while credentials sit in hardware `AndroidKeyStore` (`aimks1:`) behind `BiometricLockPolicy` `ON_STOP` auto-re-lock.
+- **1-Tap Server & Cloud Chronological Restore Engine:** Pulls and replays historical bundles (`oldest → newest`) across all 6 destinations (or offline USB `.zip`/`.aimenc`) using a bounded 1-bundle temp cache, on-device `AIMENC1` decryption, and strictly additive duplicate-safe inserts—backed by an atomic 200-run cryptographic sync history ledger, `.aimprofile` export/import, and Obtainium automatic updates.
+
+### How the Sovereign Android Suite Compares to Play Store Alternatives
+
+| Capability | **A.I.M. Recorder `v1.1.1` + Mobile Backup `v0.8.1`** (`Apache-2.0`) | **Play Store Call Recorders** (`$10–$240/yr`) | **Legacy Monolithic XML Backup Apps** |
+| :--- | :--- | :--- | :--- |
+| **Price, Ads & Play Services** | **`$0` · `0` ads · `0` trackers · `0` Play Services** (GrapheneOS / F-Droid / Obtainium ready) | Subscriptions + ad SDKs + `AD_ID` | Freemium + ad SDKs + Play Services Drive SDK |
+| **Call & Voice Audio Quality** | **Single-APK + 4-Stage Broadcast Mastering** (`AAC-LC`/`Opus`/lossless `FLAC`, `+12.8–13.9%` diarized words) | Split 2-APK Helper + narrowband `8 kHz .amr` | None (does not capture or sync call audio) |
+| **Daily Backup Footprint & MMS** | **`~5–30 MB/day` incremental Delta ZIPs**, raw binary `media/*` (`0%` Base64, `80 MB` chunking; reclaimed `36.8 GB`) | Vendor cloud audio lock-in only | `10–36+ GB` repeated full XML + Base64 bloat (OOM / `413` crashes) |
+| **Android 14/15 Encrypted 1-on-1 RCS** | **Background capture unlocked** (`READ_RESTRICTED_MESSAGES`) while Google Messages & RCS stay active | None | Silently misses encrypted 1-on-1 RCS chats |
+| **Studio Editor, Pre-Roll & Wear OS** | **Zero-FFmpeg Trim/Cut/Splice + `180s` RAM Pre-Roll Dashcam + FOSS Bluetooth Wear OS app** | Paywalled IAPs or separate apps | None |
+| **Cryptography, Provenance & Restore** | **SHA-256 provenance chain + `AIMENC1` `AES-256-GCM` (`210k` PBKDF2) + Two-Phase ACK + 1-Tap Cloud/Server Restore** | Server-held keys; manual downloads | Plaintext prefs / weak ZIP passwords; OOM-prone monolithic parse |
+| **AI Transcription & Long-Term Memory** | **Streams directly into local `aim-calendar` (Whisper `large-v3` + Pyannote + LanceDB, `$0/mo` unlimited)** | Per-minute cloud transcription fees | None |
+
+---
+
 ## 🛠️ Active Ecosystem Tools: Honest Status & Comparisons
 
-Every active repository in the stack is grouped below with its **verified version / git pin** (last synced `2026-12-28` so version drift is immediately obvious), **real completion state**, and comparison to paid SaaS and existing open-source tools.
+Every active repository in the stack is grouped below with its **verified version / git pin** (baseline synced `2026-12-28`; `aim-grammar`, `aim-recorder`, and `aim-mobile-backup` verified & expanded `2026-12-30`), **real completion state**, and comparison to paid SaaS and existing open-source tools.
 
 ### 1. Fleet Cockpits, Schedulers & Visualizers
 
@@ -137,8 +225,8 @@ Every active repository in the stack is grouped below with its **verified versio
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[aim-memory](https://github.com/BrianV1981/aim-memory)** | `v1.0.1` (`RAG 5.21`, `main @ f2f9a6c`) | `🟢 Stable Library` *(Audit `A+`; `7/7` Linux + Windows CI + Gitleaks; `Apache-2.0`)* | Mem0 Pro / Zep Cloud (`$19–$249/mo`) | Basic Chroma / naive vector RAG | Standalone Python `MemoryClient` & `VectorBackend` combining LanceDB vectors + Tantivy BM25 FTS + `1.5x` entity reranking (**95.6% Recall@5** on LongMemEval) on local `.parquet` files with `$0` cloud vector hosting and optional `[cloud]` deps. |
 | **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** | `v1.4.0` (`main @ 0deb445`) | `🟡 WIP — Phase 1 Live` *(Audit `A`; `131/131` pytest + GHA CI green; `Apache-2.0`)* | Limitless / Rewind AI (`$19–$29/mo` cloud lifelog) | Manual XML scripts + scattered notes | Local-first communications exocortex (`131/131` tests): syncs Android SMS/MMS XML backups + call recordings via delta ingest / `rclone`, interleaves diarized call transcripts into Obsidian Daily Notes, indexes into LanceDB, and auto-prunes `190+ GB` of superseded XMLs. **Unfinished:** Phase 2 MMS vision/translation (`#13`) and Phase 3 Gemini + Google Calendar sync (`#14`) are not built yet. |
-| **[aim-recorder](https://github.com/BrianV1981/aim-recorder)** | `Unversioned` (`main @ 892ef63`) | `🟢 Daily Driver` *(`40/40` JVM unit tests + Android CI green; `Apache-2.0`)* | Paid Android call-recorder subscriptions (`$30–$60/yr`) | Ad-ridden Play Store call recorders | Sovereign, zero-ad, zero-paywall, single-APK Android 14/15 Call, VoIP, and Field Voice Memo Recorder with Whisper-first DSP and open v2 sidecar metadata feeding `aim-calendar`. |
-| **[aim-mobile-backup](https://github.com/BrianV1981/aim-mobile-backup)** | `Unversioned` (`main @ 1299d0f`) | `🟢 Daily Driver` *(`61/61` unit tests + Android CI green; `Apache-2.0`)* | Cloud SMS/call backup SaaS | Manual full-dump XML exports | Sovereign Android 14/15 Incremental Delta Shipper (SMS, Binary MMS, Call Logs, and TalkerACR/AIM Recorder audio) streaming directly to `aim-calendar` over Tailscale/LAN. |
+| **[aim-recorder](https://github.com/BrianV1981/aim-recorder)** | `v1.1.1` (`main @ 4aa2160`) | `🟢 Daily Driver` *(Audit `A`, Pass 2; `101/101` JVM tests across `:app`/`:wear`/`:wear-protocol`, signed Phone + Wear OS APKs & Android CI green; `Apache-2.0`)* | Paid Android call-recorder & transcription SaaS (`$10–$240/yr`) | Split 2-APK Play Store call recorders | Flagship single-APK Android 14/15 Call, VoIP, Field Memo & Wear OS Recorder with 4-Stage Broadcast Call Mastering, zero-FFmpeg Studio Editor, `180s` Pre-Roll Dashcam, SHA-256 provenance chain, and zero Play Services ([see full showcase](#-aim-recorder-comaimrecorder)). |
+| **[aim-mobile-backup](https://github.com/BrianV1981/aim-mobile-backup)** | `v0.8.1` (`main @ de8af21`) | `🟢 Daily Driver` *(Audit `A+`, Pass 4, `11/11` closed; `103/103` JVM + Robolectric SDK 34 tests, `3.01 MB` R8-shrunk signed APK & Android CI green; `Apache-2.0`)* | Cloud SMS/call backup SaaS | Legacy monolithic Base64 XML backup apps | Flagship Android 14/15 4-Stream Incremental Delta Shipper & 1-Tap Server/Cloud Chronological Restore Engine (SMS, raw binary MMS, encrypted 1-on-1 RCS, Call Logs & 7-Source Audio Hub) across 6 Play-Services-free destinations with optional `AIMENC1` `AES-256-GCM` ([see full showcase](#-aim-mobile-backup-comaimmobilebackup)). |
 | **[aim-flight-recorder](https://github.com/BrianV1981/aim-flight-recorder)** | `v1.0.7` (`master @ 0de0aab`; `ROADMAP` `v1.0.0`) | `🟡 Daily Utility` *(Audit `C+`; `12/12` pytest + GHA CI green; `Apache-2.0`)* | Paid LLM log summarizers / token burn | Raw `jq` over multi-MB `.jsonl` caches | Deterministic, zero-token Python extractor turning noisy Antigravity & Grok CLI `.jsonl` transcripts into clean, human-readable Markdown **Flight Records** for audits and post-mortems. |
 | **[aim-knowledge](https://github.com/BrianV1981/aim-knowledge)** | `Unversioned` (`main @ abe324f`) | `🟢 Public Vault` *(`Apache-2.0`; consolidated single `main`)* | Gated AI newsletters / paid courses | Scattered blog posts | Public Obsidian vault containing `123` tracked Markdown notes, architectural post-mortems (*Scribe Suicide*, *The 30% Rule*, *The Great Convergence*), and RAG 5.21 benchmark proofs. |
 
@@ -154,13 +242,18 @@ Every active repository in the stack is grouped below with its **verified versio
 | **[aim-google](https://github.com/BrianV1981/aim-google)** | `v0.13.0-dev` (`main @ d7f49f4`) | `🟢 Daily Utility` *(Audit `B−`; `14/14` Go pkgs, `MIT`)* | Zapier / Make (`$20–$99/mo` Workspace glue) | Heavy OAuth MCP wrappers | Fast, script-friendly Go CLI for Gmail, Drive, Calendar, Docs, Sheets, and YouTube (customized fork of Peter Steinberger's MIT `gogcli` with A.I.M. YouTube & workflow additions). *(Install from source via `make`.)* |
 | **[aim-mcp](https://github.com/BrianV1981/aim-mcp)** | `Unversioned` (`master @ 371eec1`) | `🟢 Production Server` *(`Apache-2.0`; Tests & Secret Guard CI green)* | Managed multi-tenant MCP gateways | Raw single-tenant stdio MCP bridges | Lightweight Starlette/Uvicorn multi-tenant MCP server (`Streamable HTTP /mcp` + legacy `/sse`) with C-level SQLite read-only authorizer (`sqlite3.set_authorizer`), CPU/row guards, and strict session-to-tenant binding. |
 
+### 4. Sovereign Writing & Local Productivity
+
+| Tool | Version | Real Status | Replaces (Paid SaaS) | Replaces (Existing OSS) | Why Use A.I.M. / Honest Caveat |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[aim-grammar](https://github.com/BrianV1981/aim-grammar)** | `v1.9.2` (`main @ 9836a06`; `v1.8.0` Release `13/13` live) | `🟢 Daily Driver` *(Audit `A+` baseline @ `v1.8.0`, Pass 25 `32/32` closed; `v1.9.2` `164/164` Vitest + `6/6` Rust + 5-engine & 5-round Chaos E2E + 3/3 OS HUD CI green; `Apache-2.0`)* | Cloud grammar & writing SaaS (`$120–$360/yr`) | Bare browser spellcheck / heavy JVM grammar servers | Flagship 5-workspace local-first writing, grammar, `.aim-pack.json` macro/dictionary & language-learning suite (Chrome/Firefox MV3, 3-OS Tauri v2 Desktop HUD, VS Code, Obsidian) with 30K/50K quantized offline LM, System-One local AI routing, Exam-Safe SHA-256 receipts & verifiable `0 B` egress ([see full showcase](#-sovereign-writing--local-ai-suite-aim-grammar)). **Honest Caveat:** Non-English coverage (`es`/`fr`/`de`) is narrower than 30+-language suites; mobile IME & native Office add-ins not yet built. |
+
 ---
 
 ## 📊 Benchmarks & Standalone Open-Source Utilities
 
 | Project | Version | License | Category | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **[aim-grammar](https://github.com/BrianV1981/aim-grammar)** | `v1.7.0` (`main @ f14ad7f`) | `Apache-2.0` | Utility | Free, local-first replacement for Grammarly — Harper WASM (`5.2ms`), WebGPU/Ollama AI, Voice DNA, Anti-AI-Slop Shield, Living Language packs & verifiable `0 B` external egress. |
 | **[locomo-v2](https://github.com/BrianV1981/locomo-v2)** | `v2.1.0-stable` (`main @ 63d8fe0`) | `CC-BY-NC-4.0` | Benchmark | Community-corrected, 100% solvable edition of the LoCoMo long-term conversational memory benchmark (fixes 99 ground-truth hallucinations and 82 dead image links). |
 | **[locomo-visual-ground-truth](https://github.com/BrianV1981/locomo-visual-ground-truth)** | `Unversioned` (`main @ b69baf6`) | Dataset | Benchmark | Visual ground-truth dataset (`774` images) and multi-model OCR translation cache for LoCoMo. |
 | **[aim-aerospace-benchmark](https://github.com/BrianV1981/aim-aerospace-benchmark)** | `v1.53.0` (`main @ 7b7c3fa`) | `MIT` | Benchmark | Empirical aerospace orbital-mechanics debugging benchmark sandbox. |
