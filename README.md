@@ -7,7 +7,7 @@
 [![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.8.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua)
 [![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.2_%7C_MD_v0.4.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
 [![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
-[![Versions Synced](https://img.shields.io/badge/All_26_Repos_Synced-2026--12--30-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
+[![Versions Synced](https://img.shields.io/badge/All_24_Repos_Synced-2026--12--30-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
 
 **A.I.M. (*Actual Intelligent Memory*)** is a self-hosted, open-source software ecosystem for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—where **every model and every CLI/IDE harness shares the exact same short-term and long-term project memory (`LanceDB` + `memory-wiki/` + `HANDOFF.md`)**, alongside sovereign local-first desktop writing (**`aim-grammar`**), a paywall-free Obsidian-compatible Markdown Knowledge OS (**`aim-md`**), and Play-Services-free Android personal exocortex tools (**`aim-recorder`** + **`aim-mobile-backup`** → **`aim-calendar`**), with zero SaaS seat fees or vendor lock-in.
 
@@ -253,7 +253,7 @@ flowchart LR
 
 ## 🛠️ Active Ecosystem Tools: Honest Status & Comparisons
 
-Every active repository in the stack is grouped below with its **verified version / git pin** (all 26 active repositories verified against live GitHub commits on `2026-12-30`), **real completion state**, and comparison to paid SaaS and existing open-source tools.
+Every active repository in the stack is grouped below with its **verified version / git pin** (all 24 active repositories verified against live GitHub commits on `2026-12-30`), **real completion state**, and comparison to paid SaaS and existing open-source tools.
 
 ### 1. Fleet Cockpits, Schedulers & Visualizers
 
@@ -301,8 +301,6 @@ Every active repository in the stack is grouped below with its **verified versio
 | :--- | :--- | :--- | :--- | :--- |
 | **[locomo-v2](https://github.com/BrianV1981/locomo-v2)** | `v2.1.0-stable` (`main @ 63d8fe0`) | `CC-BY-NC-4.0` | Benchmark | Community-corrected, 100% solvable edition of the LoCoMo long-term conversational memory benchmark (fixes 99 ground-truth hallucinations and 82 dead image links). |
 | **[locomo-visual-ground-truth](https://github.com/BrianV1981/locomo-visual-ground-truth)** | `Unversioned` (`main @ b69baf6`) | Dataset | Benchmark | Visual ground-truth dataset (`774` images) and multi-model OCR translation cache for LoCoMo. |
-| **[aim-aerospace-benchmark](https://github.com/BrianV1981/aim-aerospace-benchmark)** | `v1.53.0` (`main @ 7b7c3fa`) | `MIT` | Benchmark | Empirical aerospace orbital-mechanics debugging benchmark sandbox. |
-| **[aim-benchmark-oracle](https://github.com/BrianV1981/aim-benchmark-oracle)** | `Unversioned` (`main @ 2d2fea8`) | `MIT` | Benchmark | Orbital Delta-V ($\Delta v$) reference calculator and oracle test suite. |
 | **[Ad-Free-SMS-Backup-Restore](https://github.com/BrianV1981/Ad-Free-SMS-Backup-Restore)** | `v1.0` (`master @ c5eb5b1`) | `GPL-3.0` | Utility | Clean, ad-free native Android (Kotlin + Jetpack Compose) SMS/MMS backup and restore utility. |
 | **[opensitebackup](https://github.com/BrianV1981/opensitebackup)** | `v0.1.0-alpha.2` (`main @ a06d394`) | `GPL-3.0` | Utility | Self-hosted website backup and verified restore-drill pipeline (`GPL-3.0` going forward; `v0.1.0-alpha.*` tags `MIT`). |
 
