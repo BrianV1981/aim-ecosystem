@@ -10,3 +10,8 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2026-12-30] update | Flagship Integration of `aim-grammar`, `aim-recorder`, & `aim-mobile-backup` (`#6`)
 - Audited live `main` commits, CI runs, `aim-auditor` verdicts, releases, and READMEs across `aim-grammar` (`v1.9.2` / `9836a06`), `aim-recorder` (`v1.1.1` / `4aa2160`), and `aim-mobile-backup` (`v0.8.1` / `de8af21`).
 - Promoted all three into full flagship showcase sections in [README.md](../README.md) (`decca6f`, Closes `#6`) with Mermaid architecture/pipeline diagrams, verified feature breakdowns, honest limitations, and comparison tables, and synced [pages/ecosystem-overview.md](pages/ecosystem-overview.md).
+
+## [2026-12-30] update | Full 26-Repo Ecosystem Audit & `aim-md` Flagship Integration (`#7`)
+- Swept all 67 public `BrianV1981` repositories against [README.md](../README.md) (`d2cd3a6`, Closes `#7`): discovered and added brand-new flagship **`aim-md`** (`v0.4.0`, `14eb0ba`, Grade `A`, `109/109` tests, Obsidian-compatible local Markdown/`.canvas` Knowledge OS with `$0` QR E2EE sync, static publish & 12-tool `aim-md-mcp`).
+- Upgraded **`aim-calendar`** (`v1.4.0`, `0d09b56`) from stale Phase 1 WIP to Production Exocortex (Phases 1–3 complete: `locomo-v2` vision, isolated IMAP/OAuth2 email vaults, multi-account bi-directional Google Calendar, standalone Web UI + GitHub Pages demo, Scoped MCP `:8767`) and updated **`aim-mailbox`** (`bf84733`, Pass 8 `A+`, `80/80` pytest, `13` wake drivers incl. `grokbot-webhook` & `muse-cli`, `#37` ghost-doorbell fix).
+- Refreshed all remaining 14 active commit pins to `2026-12-30` live `HEAD` SHAs (`26/26` verified) and synced [pages/ecosystem-overview.md](pages/ecosystem-overview.md).
