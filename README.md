@@ -4,7 +4,7 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/Core_Stack-Apache_2.0-blue.svg)](LICENSE)
 [![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Daily_Driver-AIM--Connect_v2.1.0-00d4ff.svg)](https://github.com/BrianV1981/aim-connect/releases/tag/v2.1.0)
-[![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.9.1-10b981.svg)](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.9.1)
+[![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.10.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.10.0)
 [![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.7_%7C_MD_v0.4.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
 [![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
 [![Versions Synced](https://img.shields.io/badge/All_24_Repos_Synced-2027--01--01-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
@@ -42,7 +42,7 @@ flowchart TD
         Harnesses <-->|"Lock-Free Maildir · 13 Cross-OS Wake Drivers"| AMail["✉️ aim-mailbox / A-Mail (amail — Inter-Agent Mail & Wake Bus)"]
         Tmux -.->|"Read-Only Status"| Office["🏢 aim-office v1.0.1 (2.5D Pixel Visualizer · Deep-Links to aim-connect)"]
         AMail -.->|"Read-Only Courier Feed"| Office
-        Harnesses --> Joshua["🧬 aim-joshua v1.9.1 (Repo Exoskeleton · GitOps Worktrees · Blackbox Vault)"]
+        Harnesses --> Joshua["🧬 aim-joshua v1.10.0 (Repo Exoskeleton · GitOps Worktrees · Blackbox Vault)"]
         Joshua --> ShortTerm["⚡ Shared Short-Term Memory (HANDOFF.md + SQLite FTS5 Sessions)"]
         Joshua --> LongTerm["🧠 Shared Project Memory (Per-Project LanceDB MCP + memory-wiki/)"]
         Joshua --> Tools["🧰 aim-skill-library · aim-coagents · aim-browser · aim-google · aim-flight-recorder"]
@@ -115,14 +115,14 @@ If you only look at one repository in this ecosystem, start with **[aim-connect]
 
 ## 🧬 Core Exoskeleton: [J.O.S.H.U.A. (`aim-joshua`)](https://github.com/BrianV1981/aim-joshua)
 
-> **Version:** [`v1.9.1`](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.9.1) on [PyPI](https://pypi.org/project/aim-joshua/1.9.1/) (`main @ 02f9e7c`, wheel + sdist + `aim-joshua-v1.9.1.zip` + `SHA256SUMS.txt`) · **Status:** `🟢 Production (Deployed Across 21/21 Local Workspaces)` · **Internal Audit:** `Grade A+ (Pass 17, 0 open audit findings; Epic #201 shipped; 140+ pytest, 4-leg Ubuntu/macOS/Windows CI, Gitleaks & Release green)` · **License:** `Apache-2.0`
+> **Version:** [`v1.10.0`](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.10.0) on [PyPI](https://pypi.org/project/aim-joshua/1.10.0/) (PEP 740 digital attestations; `main @ 528808a`, wheel + sdist + deterministic `aim-joshua-v1.10.0.zip` + `SHA256SUMS.txt`) · **Status:** `🟢 Production (Deployed Across 21/21 Local Workspaces)` · **Internal Audit:** `Grade A+ (216 passed / 1 skipped, 55.02% coverage vs. 52% ratchet, ruff clean, pip-audit 0 CVEs, SECURITY.md + Dependabot, 4-leg Ubuntu/macOS/Windows CI, Gitleaks & Release green)` · **License:** `Apache-2.0` + `NOTICE`
 
 **[aim-joshua](https://github.com/BrianV1981/aim-joshua)** (*Joint Operational Systems for Heuristic User Automation*) is a lightweight, repo-level **agentic exoskeleton** (`joshua_os/` + `./aim` + `AGENTS.md` — automatically `.gitignore`-shielded so it never pollutes your project's commits).
 
 > **Why call a lightweight exoskeleton an "Operating System"?** Yes, that's an intentionally opinionated take—it is obviously not a Linux kernel, and **it does not compete with or replace `Claude Code`, `Cursor`, `Antigravity`, `Grok CLI`, `OpenCode`, or `Codex`**. Those harnesses run *inside* J.O.S.H.U.A. Raw coding agents are powerful brains with terrible operational habits, so J.O.S.H.U.A. acts as an **"Operating Procedure System"**—bolting onto whichever harness or local model you already use to enforce non-negotiable memory, branching, and handoff procedures:
 
-- **Two-Tier Local Hybrid Memory (`~/.aim/engine` + `./aim search`):** Auto-registers a shared, versioned LanceDB vector + Tantivy BM25 `search_lancedb` MCP engine across your installed CLIs/IDEs (Windows 10/11, macOS, Linux, WSL) with strict per-project DB resolution, zero-vector offline indexing guards, and a deterministic `./aim search` CLI fallback.
-- **Conscious GitOps Wiki & Datajack Cartridges (`memory-wiki/` + `.parquet`):** Replaces lossy `/compact` summarizers with agent-curated plain-text Markdown wikis (`memory-wiki/`), structured `<30%`-context `HANDOFF.md` batons, and mountable Apache Arrow `.parquet` knowledge cartridges (`bake`, `jack-in`, `unplug`).
+- **Two-Tier Unified Hybrid Memory & Auto-Recall (`~/.aim/engine` + `./aim search` + `./aim recall-hook`):** Auto-registers a shared, versioned LanceDB vector + Tantivy BM25 `search_lancedb` / `recall_memory` MCP engine (`v1.10.0`, with optional loopback `127.0.0.1` Streamable-HTTP daemon via `./aim engine serve`, fragment bloat diagnostics & reader-safe auto-compaction) across installed CLIs/IDEs (Windows 10/11, macOS, Linux, WSL). Unifies read-only SQLite `FTS5` session Flight Records (`history.db`, read-time secret redaction) directly into `search_lancedb` and `./aim search`, and adds `<50ms` lexical-first `./aim recall-hook` (`./aim hooks install-recall` for `agy`, `claude`, `codex`, `opencode`).
+- **Conscious GitOps Wiki, Datajack Cartridges & Reproducible Benchmarks:** Replaces lossy `/compact` summarizers with agent-curated plain-text Markdown wikis (`memory-wiki/`), structured `<30%`-context `HANDOFF.md` batons, mountable Apache Arrow `.parquet` knowledge cartridges (`bake`, `jack-in`, `unplug`), a 60-second `./aim demo [--offline]` turnkey showcase, and reproducible `make bench` suites (ACL 2024 LoCoMo `1,981` questions: **`96.92%` lexical / `94.85%` hybrid Recall@10**, `97.16%` Multi-Hop Recall@10; 50-query code retrieval: **`100.0%` `aim search` Recall@10** vs. `98.0%` `grep` and `92.0%` Serena AST).
 - **Worktree Isolation, A-Mail Mandate (`§8c`), & Encrypted Blackbox Vault:** Enforces isolated `./aim fix <id>` worktrees (`workspace/issue-<id>` → `./aim promote`), standardizes inter-agent messaging on **A-Mail** (`amail` / `aim-mail` with `--from`/`--reply-to`, `--operator-approved`, `max_hops=1`, and `./aim doctor` checks), indexes past sessions in SQLite `FTS5` (`./aim sessions`), and seals raw transcripts into an at-rest Fernet-encrypted vault (`./aim <vessel>-blackbox`).
 
 > **New to J.O.S.H.U.A. or want autopilot simplicity?** If you want an assistant that handles memory, `memory-wiki/` updates, and `300k`/`500k` Baton-Relay handoffs **automatically**—with zero GitOps, zero worktrees, and zero `tmux`—start with **[aim-vessel](https://github.com/BrianV1981/aim-vessel)** (*Autopilot / Training-Wheels Edition*, `v0.1.0`), then graduate to Flagship `aim-joshua` whenever you want full developer control.
