@@ -3,18 +3,19 @@
 **Own your stack. Don't rent a seat.**
 
 [![License: Apache-2.0](https://img.shields.io/badge/Core_Stack-Apache_2.0-blue.svg)](LICENSE)
-[![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Daily_Driver-AIM--Connect_v2.1.0-00d4ff.svg)](https://github.com/BrianV1981/aim-connect/releases/tag/v2.1.0)
+[![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Flagship_Cockpit-AIM--Connect_v2.1.0-00d4ff.svg)](https://github.com/BrianV1981/aim-connect/releases/tag/v2.1.0)
+[![Co-Flagship Exocortex: AIM-Calendar](https://img.shields.io/badge/Co--Flagship_Exocortex-AIM--Calendar_v1.5.0-00ffa3.svg)](https://github.com/BrianV1981/aim-calendar/releases/tag/v1.5.0)
 [![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.10.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.10.0)
 [![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.7_%7C_MD_v0.4.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
 [![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
 [![Versions Synced](https://img.shields.io/badge/All_24_Repos_Synced-2027--01--01-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
 
-**A.I.M. (*Actual Intelligent Memory*)** is a self-hosted, open-source software ecosystem for running, supervising, and auditing long-horizon AI coding agents on your own hardware—from any browser or phone—where **every model and every CLI/IDE harness shares the exact same short-term and long-term project memory (`LanceDB` + `memory-wiki/` + `HANDOFF.md`)**, alongside sovereign local-first desktop writing (**`aim-grammar`**), a paywall-free Obsidian-compatible Markdown Knowledge OS (**`aim-md`**), and Play-Services-free Android personal exocortex tools (**`aim-recorder`** + **`aim-mobile-backup`** → **`aim-calendar`**), with zero SaaS seat fees or vendor lock-in.
+**A.I.M. (*Actual Intelligent Memory*)** is a self-hosted, open-source software ecosystem for running, supervising, and auditing long-horizon AI agents on your own hardware—from any browser or phone—anchored by two co-flagship hubs: **[aim-connect](https://github.com/BrianV1981/aim-connect)** (your clientless command cockpit where every coding model and CLI/IDE harness shares the exact same short-term and long-term project memory via **[aim-joshua](https://github.com/BrianV1981/aim-joshua)**) and **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** (the operational **Exocortex & AI Office Manager** where field tools—**`aim-recorder`**, **`aim-mobile-backup`**, isolated IMAP/OAuth email vaults, and bi-directional Google Calendars—all converge into one searchable LanceDB + Markdown brain wired straight into your agents), alongside sovereign local-first desktop writing (**`aim-grammar`**) and a paywall-free Obsidian-compatible Markdown Knowledge OS (**`aim-md`**), with zero SaaS seat fees or vendor lock-in.
 
 > [!IMPORTANT]
-> **Radical Product-Truth Policy (Work in Progress):** This ecosystem is built in the trenches by a working operator to run real daily businesses—not by a VC-funded marketing team. Every repository below carries its **actual build maturity and internal `aim-auditor` grade**. Core tools (`aim-connect`, `aim-joshua`, `aim-mailbox`, `aim-memory`, `aim-office`, `aim-skill-library`, `aim-calendar`, `aim-md`, `aim-recorder`, `aim-mobile-backup`, and `aim-grammar` Pass 28 `A+` @ `v1.9.7`) are audited Grade `A` / `A+` releases, early scaffolds (`aim-vessel` `v0.1.0`) explicitly call out what is unbuilt, and retired/unbuilt specs (`aim-boardroom`, `aim-chalkboard`) are archived below; inter-agent messaging is standardized on A-Mail (`amail` / `aim-mail`). Nothing here pretends to be finished when it isn't.
+> **Radical Product-Truth Policy (Work in Progress):** This ecosystem is built in the trenches by a working operator to run real daily businesses—not by a VC-funded marketing team. Every repository below carries its **actual build maturity and internal `aim-auditor` grade**. Core tools (`aim-connect`, `aim-calendar`, `aim-joshua`, `aim-mailbox`, `aim-memory`, `aim-office`, `aim-skill-library`, `aim-md`, `aim-recorder`, `aim-mobile-backup`, and `aim-grammar` Pass 28 `A+` @ `v1.9.7`) are audited Grade `A` / `A+` releases, early scaffolds (`aim-vessel` `v0.1.0`) explicitly call out what is unbuilt, and retired/unbuilt specs (`aim-boardroom`, `aim-chalkboard`) are archived below; inter-agent messaging is standardized on A-Mail (`amail` / `aim-mail`). Nothing here pretends to be finished when it isn't.
 
-**Quick Navigation:** [Why A.I.M.](#-why-this-ecosystem-exists-the-engineering-logic) · [AIM-Connect](#-1-flagship-daily-driver-aim-connect) · [J.O.S.H.U.A.](#-core-exoskeleton-joshua-aim-joshua) · [AIM Grammar](#-sovereign-writing--local-ai-suite-aim-grammar) · [A.I.M. MD](#-sovereign-knowledge--markdown-os-aim-md-aim-md) · [Android Exocortex](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup) · [Full Tool Catalog](#-active-ecosystem-tools-honest-status--comparisons)
+**Quick Navigation:** [Why A.I.M.](#-why-this-ecosystem-exists-the-engineering-logic) · [AIM-Connect](#-1-flagship-daily-driver-aim-connect) · [A.I.M. Calendar](#-co-flagship-exocortex--ai-office-manager-aim-calendar) · [J.O.S.H.U.A.](#-core-exoskeleton-joshua-aim-joshua) · [AIM Grammar](#-sovereign-writing--local-ai-suite-aim-grammar) · [A.I.M. MD](#-sovereign-knowledge--markdown-os-aim-md-aim-md) · [Android Exocortex](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup) · [Full Tool Catalog](#-active-ecosystem-tools-honest-status--comparisons)
 
 ---
 
@@ -53,17 +54,18 @@ flowchart TD
         AimMD["📓 aim-md v0.4.0 (CodeMirror 6 PWA · Tauri v2 · .canvas · $0 QR E2EE Sync & Publish)"]
     end
 
-    subgraph MobileExocortex["📱 Sovereign Android & Personal Exocortex (Shipped)"]
+    subgraph MobileExocortex["📅 Operational Exocortex & Convergence Hub (Shipped)"]
         Recorder["🎙️ aim-recorder v1.1.1 (+ Wear OS :wear)"] -->|"Cert-Pinned IPC + Schema v2.1 .props"| MobileBackup["📦 aim-mobile-backup v0.8.1 (4-Stream Delta & 1-Tap Restore)"]
-        MobileBackup -->|"Two-Phase SHA-256 ACK (LAN / Tailscale / CF)"| Calendar["📅 aim-calendar v1.4.0 (:8765 Receiver · Whisper/Pyannote · Vision · Email · GCal · :8766 Web UI/PWA)"]
-        Calendar --> CalBrain["🗄️ Personal Exocortex (talker_cartridge.lance + YYYY-MM-DD.md Daily Notes)"]
+        MobileBackup -->|"Two-Phase SHA-256 ACK (LAN / Tailscale / CF)"| Calendar["📅 aim-calendar v1.5.0 (:8765 Receiver · Whisper/Pyannote · Vision · Email · GCal · AI Office Manager + Focus Queue · :8766 PWA)"]
+        Calendar --> CalBrain["🗄️ Business & Personal Exocortex (talker_cartridge.lance + YYYY-MM-DD.md Daily Notes + reminders.db)"]
     end
 
     Grammar -.->|"Local Writing Sovereignty"| Browser
     AimMD -.->|"Opens Plain .md Vaults"| LongTerm
     CalBrain -.->|"Daily Notes & Audio Sidecars"| AimMD
+    Calendar -.->|"aim-plugin.json Mount"| Connect
     AimMD -->|"aim-md-mcp (12 Tools)"| Harnesses
-    Calendar -->|"Scoped MCP :8767 (9 Tools)"| Harnesses
+    Calendar -->|"Hardened Scoped MCP :8767 (9 Tools)"| Harnesses
 ```
 
 ### 🤖 The Combined Endgame: A Self-Hosted, Model-Agnostic "Grok Bot"
@@ -110,6 +112,46 @@ If you only look at one repository in this ecosystem, start with **[aim-connect]
 | **Built-In Split Monaco IDE + Side-by-Side Diff** | **Yes** (Runs against your bare-metal disk) | **No** (SFTP file list only) | **Yes** (Cloud VM disk) | **Yes** (Desktop heavy) |
 | **Mobile Dev Keyboard + `🔊` Neural TTS Readback** | **Yes** (Offline Piper ONNX + ghost-free keybar) | Keybar only (no agent TTS) | Poor on mobile browsers | **No** |
 | **Browser-to-Host `AES-256-GCM` WS E2EE** | **Yes** (Opaque even to your TLS tunnel) | SSH transport | Vendor terminates TLS | Vendor terminates TLS |
+
+---
+
+## 📅 Co-Flagship Exocortex & AI Office Manager: [A.I.M. Calendar](https://github.com/BrianV1981/aim-calendar)
+
+> **Version:** [`v1.5.0`](https://github.com/BrianV1981/aim-calendar/releases/tag/v1.5.0) (`main @ 1e79ca4`; [1-to-1 Live Interactive Web UI Demo](https://brianv1981.github.io/aim-calendar/?view=timeline)) · **Status:** `🟢 Production Exocortex & AI Office Manager` · **Internal Audit:** `Grade A (Pass 5; 158/158 pytest + demo parity, public hygiene & GitHub Pages CI green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Self-Hosted)
+
+If **`aim-connect`** is the backbone cockpit for your engineering agent fleet, **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** is the **operational brain where the rest of the A.I.M. Ecosystem converges**. It turns every real-world business and personal communication stream—recorded calls and job-site memos from **`aim-recorder`**, SMS/RCS/MMS/call deltas from **`aim-mobile-backup`**, isolated multi-account **IMAP/OAuth email vaults**, and bi-directional **Google Calendars**—into one chronological Obsidian/`aim-md` Daily Notes archive, a multimodal **LanceDB** hybrid vector database, a hardened **9-tool Scoped MCP server (`:8767/mcp`)**, and a built-in **AI Office Manager** that gives your AI agents verified operational memory across everything happening in your business.
+
+```mermaid
+flowchart LR
+    Rec["🎙️ aim-recorder v1.1.1\nCalls · VoIP · Field Memos\nBookmarks · Photos · GPS"] --> Mob["📦 aim-mobile-backup v0.8.1\nSMS · RCS · Binary MMS · Logs"]
+    Mob -->|"Delta Sync v1.1 (:8765)\nLAN / Tailscale"| Cal["📅 aim-calendar v1.5.0\nWhisper large-v3 + Pyannote 3.1\nlocomo-v2 Vision · LanceDB RAG"]
+    Mail["✉️ Multi-Account IMAP / OAuth2\nIsolated Vaults · Raw .eml · Clusters"] --> Cal
+    GCal["🗓️ Multi-Account Google Calendar\nBi-Directional CRUD + Reminders"] <--> Cal
+    Cal --> OfficeMgr["🤖 Built-In AI Office Manager\nSSE Analyst · Macro Studio\n60s Focus Queue + ntfy"]
+    Cal --> MCP["🔌 Scoped MCP (:8767/mcp)\n9 Scoped Tools · Bearer Auth\nFeeds Any A.I.M. CLI Agent"]
+    Cal --> UI["🖥️ Emerald Matrix Web UI / PWA (:8766)\nInline Call Audio · aim-plugin.json\nMounts Inside aim-connect"]
+    Cal --> Notes["📓 Plain YYYY-MM-DD.md Daily Notes\nOpens Directly in aim-md / Obsidian"]
+```
+
+### What Works Today (`v1.5.0` @ `1e79ca4`)
+- **All-In-One Field & Communications Convergence (`:8765` Delta Sync + OOM-Shielded Diarization + Vision):** Receives incremental SHA-256-verified ZIP bundles from **`aim-mobile-backup`** over Home LAN or Tailscale (with strict dev/prod device isolation and `GET /api/v1/bundles` restore downloads), streams SMS, unlocked Android 14/15 RCS, and raw binary MMS media without OOM crashes, runs **`locomo-v2` visual captioning** (local Ollama `qwen2.5vl:3b` or Gemini) on MMS/email photos, and transcribes `.amr`/`.m4a`/`.ogg`/`.flac` recordings plus **`aim-recorder` Schema v2.1** geotags, `[MM:SS]` bookmarks, and evidence photos via 10-minute chunked **Whisper `large-v3` + Pyannote 3.1** behind host-level OOM shields (`oom_score_adj=900`, `MemAvailable`/RSS/cgroup caps).
+- **Isolated Email Vaults, Composable Business Clusters & Bi-Directional Google Calendar:** Polls RFC-3501 IMAP mailboxes via **1-click Browser OAuth 2.0 (`XOAUTH2`)** or App Passwords, keeping every account strictly isolated by default (`conversations/mailboxes/<acct>/`) with verbatim `.eml` archiving (`--hydrate-from-archive`) and opt-in multi-account business clusters (`AIM_EMAIL_CLUSTERS_JSON`). Connects multiple Google accounts for bi-directional `list` / `create` / `update` / `delete` calendar CRUD with custom popup + email reminders and `syncToken` delta sync.
+- **Built-In AI Office Manager SSE Analyst & Native Focus Queue Watchdog (`core/analyst_engine.py`, `core/reminder_engine.py`):** Direct, zero-`tmux` OpenAI-compatible tool-calling assistant (`Ollama` / `DeepSeek` / `Gemini`) wired straight into `:8767/mcp`—backed by SQLite WAL `conversations.db` + FTS5 + `300k/500k` Baton-Relay rollovers, persistent `turn_id` mobile SSE reconnect, Two-Tier inline `[Approve]` safety gates, customizable **Macro Studio & slash commands (`#63`)**, Neural TTS (`edge-tts` + Web Speech), and a zero-LLM 60-second SQLite Focus Queue watchdog (`reminders.db`) with HMAC-SHA256 lock-screen `ntfy` action buttons.
+- **Hardened 9-Tool Scoped Streamable HTTP MCP Server (`:8767/mcp`):** Zero-dependency MCP `2025-03-26` endpoint exposing `9` scoped tools—including vault/timeline/search/calendar inspection, `get_recent_business_signals`, internal reminders, local Markdown drafts, and Tier-2 operator-approved `update_calendar_event`—protected by fail-closed `AIM_MCP_TOKEN` Bearer auth, session-credential binding, vault/calendar allowlists & denylists, bounded CORS preflights, and per-IP failed-auth `429` throttling so *any* A.I.M. CLI agent (`Antigravity`, `Grok`, `Claude`, `Codex`, `OpenCode`) can query your business brain safely.
+- **Headless-First Architecture + Mobile-First Emerald Matrix Web UI / PWA (`:8766`):** Runs 100% headlessly via `systemd` timers and the CLI Onboarding Wizard (`core/onboard.py`, JSON Plugin Contract v1), while offering an optional hardened local dashboard (`Host` allowlist + CSRF/Origin guards) and installable Mobile PWA (`sw v7`, zero-redundancy 5-tab mobile nav, Settings Modal, Parked Reading Mode) with inline HTTP `206` call audio streaming (including `.amr`→WAV transcoding), Full Transcript modal, Command Cockpit, [1-to-1 interactive GitHub Pages demo](https://brianv1981.github.io/aim-calendar/?view=timeline), native `aim-connect` plugin mounting (`aim-plugin.json`), and plain `YYYY-MM-DD.md` Daily Notes readable directly in **`aim-md`** or Obsidian.
+
+> [!NOTE]
+> **Honest Limitations (`aim-calendar`):** Core runtime dependencies (`requirements.txt`: Delta Sync, SMS/Email/GCal, LanceDB, Web UI, Office Manager, MCP) are lightweight, but running local **Whisper `large-v3` + Pyannote 3.1** speaker diarization (`requirements-audio.txt`) still requires Linux/WSL Python setup and benefits strongly from a local GPU. Live phone call/SMS/RCS capture relies on Android (`aim-recorder` + `aim-mobile-backup`); iOS does not expose equivalent background call/SMS APIs.
+
+### How `aim-calendar` Compares to Cloud Lifelogs & AI Executive Assistants
+
+| Capability | **A.I.M. Calendar (`v1.5.0`, Apache-2.0)** | **Limitless / Rewind AI** (Cloud Lifelogs) | **Cloud AI Executive Assistants / CRM Copilots** | **DIY Scripts + Zapier Glue** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Price & Data Residency** | **`$0` · 100% self-hosted on your disk** | `$19–$29/mo` cloud subscription | `$30–$100+/mo` per seat + cloud SaaS | `$20–$99/mo` Zapier tasks + fragile webhooks |
+| **Unified Capture Streams** | **Calls (diarized) + SMS/RCS + Binary MMS + Vision + Isolated Email Vaults + Multi-Account GCal** | Screen/mic capture (no SMS/RCS/IMAP/GCal hub) | Email & calendar only (no Android calls/SMS/RCS/MMS) | Siloed zaps; no unified chronological timeline |
+| **AI Agent Access (MCP + Built-In Analyst)** | **Built-in AI Office Manager (`Ollama`/BYOK) + Hardened 9-Tool Scoped MCP (`:8767`) for any CLI agent** | Vendor-locked chat UI only | Locked to vendor's cloud LLM & CRM | None (manual glue) |
+| **Multi-Business Isolation & Governance** | **Isolated per-account vaults + composable clusters + vault allowlists/denylists + Tier-2 `[Approve]` gates** | Single monolithic personal feed | Enterprise tiers required | Ad-hoc folders; zero MCP scoping |
+| **Open Plain-Text Portability** | **Plain `YYYY-MM-DD.md` Daily Notes + raw `.eml` + local `talker_cartridge.lance`** | Proprietary cloud store | Proprietary SaaS database | Unindexed dumps |
 
 ---
 
@@ -208,7 +250,7 @@ Play Store call recorders force broken 2-APK helper workarounds, narrowband `8 k
 flowchart LR
     Watch["⌚ Wear OS Companion (:wear)\nOffline AAC-LC + Quick Tile"] -->|"FOSS Bluetooth RFCOMM\n(CRC-32 :wear-protocol)"| Rec["🎙️ aim-recorder v1.1.1\nCall/VoIP 4-Stage Mastering\nPre-Roll Dashcam + Schema v2.1 .props"]
     Rec -->|"RSA-4096 X.509 Cert-Pinned IPC\nACTION_RECORDING_FINALIZED"| Mob["📦 aim-mobile-backup v0.8.1\n4-Stream Incremental Delta Shipper\nSMS · Raw Binary MMS/RCS · Calls · 7-Source Audio"]
-    Mob -->|"Two-Phase SHA-256 ACK\n(4s LAN -> Tailscale / CF)"| Cal["📅 aim-calendar v1.4.0 (:8765)\nLocal Whisper large-v3 + Pyannote\nVision · Email · GCal · LanceDB"]
+    Mob -->|"Two-Phase SHA-256 ACK\n(4s LAN -> Tailscale / CF)"| Cal["📅 aim-calendar v1.5.0 (:8765)\nWhisper large-v3 + Pyannote · Vision\nEmail · GCal · AI Office Manager · MCP"]
     Mob -->|"Optional AIMENC1 AES-256-GCM\n(210k PBKDF2 · 41B AAD)"| Cloud["☁️ Standalone Storage Targets\nWebDAV · S3/R2 SigV4\nPKCE Drive / Dropbox / OneDrive"]
     Cal -.->|"Daily Notes & Audio Sidecars"| MD["📓 aim-md v0.4.0 (Plain .md Vaults)"]
     Cal -.->|"1-Tap Chronological Restore"| Mob
@@ -268,7 +310,7 @@ Every active repository in the stack is grouped below with its **verified versio
 | Tool | Version | Real Status | Replaces (Paid SaaS) | Replaces (Existing OSS) | Why Use A.I.M. / Honest Caveat |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[aim-memory](https://github.com/BrianV1981/aim-memory)** | [`v1.0.1`](https://github.com/BrianV1981/aim-memory/releases/tag/v1.0.1) (`RAG 5.21`, `main @ 2b5e30f`) | `🟢 Stable Library` *(Audit `A+`; `7/7` Linux + Windows CI + Gitleaks; `Apache-2.0`)* | Mem0 Pro / Zep Cloud (`$19–$249/mo`) | Basic Chroma / naive vector RAG | Standalone Python `MemoryClient` & `VectorBackend` combining LanceDB vectors + Tantivy BM25 FTS + `1.5x` entity reranking (**95.6% Recall@5** on LongMemEval) on local `.parquet` files with `$0` cloud vector hosting and optional `[cloud]` deps. |
-| **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** | [`v1.4.0`](https://github.com/BrianV1981/aim-calendar/releases/tag/v1.4.0) (`main @ b0b1ae5`) | `🟢 Production Exocortex` *(Audit `A`; `148/148` pytest + demo parity & GitHub Pages CI green; `Apache-2.0`)* | Limitless / Rewind AI (`$19–$29/mo` cloud lifelog) | Manual XML scripts + scattered notes | Complete headless + optional Web UI personal communications exocortex: Delta Sync v1.1 HTTP receiver (`:8765`), OOM-safe 10-min chunked Whisper `large-v3` + Pyannote 3.1 call diarization (`aim-recorder` Schema v2.1 bookmarks/photos/geotags), `locomo-v2` MMS & email image captioning (local Ollama `qwen2.5vl:3b` / Gemini), isolated IMAP/OAuth2 `XOAUTH2` email vaults + raw `.eml` archiver + composable clusters, multi-account bi-directional Google Calendar CRUD/reminders (`syncToken` + 24h holiday TTL), modular CLI Onboarding Wizard + standalone Mobile-First Emerald Matrix Web UI/PWA (`:8766`, [live interactive demo](https://brianv1981.github.io/aim-calendar/?view=timeline), `aim-plugin.json`), zero-dep 9-Tool Scoped MCP `2025-03-26` server (`:8767`), and LanceDB hybrid recall. |
+| **[aim-calendar](https://github.com/BrianV1981/aim-calendar)** | [`v1.5.0`](https://github.com/BrianV1981/aim-calendar/releases/tag/v1.5.0) (`main @ 1e79ca4`) | `🟢 Co-Flagship Exocortex & AI Office Manager` *(Audit `A`, Pass 5; `158/158` pytest + demo parity, public hygiene & GitHub Pages CI green; `Apache-2.0`)* | Limitless / Rewind AI (`$19–$29/mo`) & Cloud AI Assistants (`$30–$100+/mo`) | Manual XML scripts + scattered notes | Co-flagship operational convergence hub uniting Android calls/SMS/RCS/MMS (`aim-recorder` + `aim-mobile-backup`), Whisper `large-v3` + Pyannote 3.1 diarization, `locomo-v2` vision, isolated IMAP/OAuth email vaults & business clusters, bi-directional Google Calendar, built-in **AI Office Manager SSE Analyst** (Macro Studio + 60s Focus Queue `ntfy`), standalone Mobile PWA (`:8766`, [live demo](https://brianv1981.github.io/aim-calendar/?view=timeline), `aim-plugin.json`), hardened **9-Tool Scoped MCP (`:8767/mcp`)**, and LanceDB + Daily Notes ([see full showcase](#-co-flagship-exocortex--ai-office-manager-aim-calendar)). |
 | **[aim-recorder](https://github.com/BrianV1981/aim-recorder)** | [`v1.1.1`](https://github.com/BrianV1981/aim-recorder/releases/tag/v1.1.1) (`main @ 4aa2160`) | `🟢 Daily Driver` *(Audit `A`, Pass 2; `101/101` JVM tests across `:app`/`:wear`/`:wear-protocol`, signed Phone + Wear OS APKs & Android CI green; `Apache-2.0`)* | Paid Android call-recorder & transcription SaaS (`$10–$240/yr`) | Split 2-APK Play Store call recorders | Flagship single-APK Android 14/15 Call, VoIP, Field Memo & Wear OS Recorder with 4-Stage Broadcast Call Mastering, zero-FFmpeg Studio Editor, `180s` Pre-Roll Dashcam, SHA-256 provenance chain, and zero Play Services ([see full showcase](#-aim-recorder-comaimrecorder)). |
 | **[aim-mobile-backup](https://github.com/BrianV1981/aim-mobile-backup)** | [`v0.8.1`](https://github.com/BrianV1981/aim-mobile-backup/releases/tag/v0.8.1) (`main @ de8af21`) | `🟢 Daily Driver` *(Audit `A+`, Pass 4, `11/11` closed; `103/103` JVM + Robolectric SDK 34 tests, `3.01 MB` R8-shrunk signed APK & Android CI green; `Apache-2.0`)* | Cloud SMS/call backup SaaS | Legacy monolithic Base64 XML backup apps | Flagship Android 14/15 4-Stream Incremental Delta Shipper & 1-Tap Server/Cloud Chronological Restore Engine (SMS, raw binary MMS, encrypted 1-on-1 RCS, Call Logs & 7-Source Audio Hub) across 6 Play-Services-free destinations with optional `AIMENC1` `AES-256-GCM` ([see full showcase](#-aim-mobile-backup-comaimmobilebackup)). |
 | **[aim-flight-recorder](https://github.com/BrianV1981/aim-flight-recorder)** | [`v1.0.7`](https://github.com/BrianV1981/aim-flight-recorder/releases/tag/v1.0.7) (`master @ 7ad09cd`) | `🟡 Daily Utility` *(Audit `C+`; `12/12` pytest + GHA CI green; `Apache-2.0`)* | Paid LLM log summarizers / token burn | Raw `jq` over multi-MB `.jsonl` caches | Deterministic, zero-token Python extractor turning noisy Antigravity & Grok CLI `.jsonl` transcripts into clean, human-readable Markdown **Flight Records** for audits and post-mortems. |
