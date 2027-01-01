@@ -16,7 +16,7 @@ Living playbook for promoting the A.I.M. Ecosystem across the A.I.M. YouTube cha
 
 ## Radical Product-Truth Editorial Rules
 - **Verify Every Claim:** Never quote outdated version numbers, test counts, or benchmark numbers from memory — check [README.md](../../README.md) or run the repo live before scripting.
-- **No Vaporware:** Explicitly label WIP / early-scaffold capabilities (e.g., `aim-vessel` `v0.1.0`, `aim-calendar` Phases 2–3) rather than presenting roadmap items as shipped.
+- **No Vaporware:** Explicitly label WIP / early-scaffold capabilities (e.g., `aim-vessel` `v0.1.0`) rather than presenting roadmap items as shipped.
 - **Public Repo Hygiene:** Keep all scripts, outlines, and notes in this repo free of private client verticals, credentials, or local host user paths.
 
 ## Episode & Campaign Pipeline
