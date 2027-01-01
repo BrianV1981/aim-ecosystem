@@ -4,7 +4,7 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/Core_Stack-Apache_2.0-blue.svg)](LICENSE)
 [![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Daily_Driver-AIM--Connect_v2.0.2-00d4ff.svg)](https://github.com/BrianV1981/aim-connect)
-[![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.8.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua)
+[![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.9.0-10b981.svg)](https://github.com/BrianV1981/aim-joshua)
 [![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.2_%7C_MD_v0.4.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
 [![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
 [![Versions Synced](https://img.shields.io/badge/All_24_Repos_Synced-2026--12--30-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
@@ -42,7 +42,7 @@ flowchart TD
         Harnesses <-->|"Lock-Free Maildir · 13 Cross-OS Wake Drivers"| AMail["✉️ aim-mailbox / A-Mail (amail — Inter-Agent Mail & Wake Bus)"]
         Tmux -.->|"Read-Only Status"| Office["🏢 aim-office v1.0.1 (2.5D Pixel Visualizer · Deep-Links to aim-connect)"]
         AMail -.->|"Read-Only Courier Feed"| Office
-        Harnesses --> Joshua["🧬 aim-joshua v1.8.0 (Repo Exoskeleton · GitOps Worktrees · Blackbox Vault)"]
+        Harnesses --> Joshua["🧬 aim-joshua v1.9.0 (Repo Exoskeleton · GitOps Worktrees · Blackbox Vault)"]
         Joshua --> ShortTerm["⚡ Shared Short-Term Memory (HANDOFF.md + SQLite FTS5 Sessions)"]
         Joshua --> LongTerm["🧠 Shared Project Memory (Per-Project LanceDB MCP + memory-wiki/)"]
         Joshua --> Tools["🧰 aim-skill-library · aim-coagents · aim-browser · aim-google · aim-flight-recorder"]
@@ -115,7 +115,7 @@ If you only look at one repository in this ecosystem, start with **[aim-connect]
 
 ## 🧬 Core Exoskeleton: [J.O.S.H.U.A. (`aim-joshua`)](https://github.com/BrianV1981/aim-joshua)
 
-> **Version:** `v1.8.0` (`main @ 41166873` · Published on PyPI) · **Status:** `🟢 Production (Deployed Across 21/21 Local Workspaces)` · **Internal Audit:** `Grade A+ (Pass 17, 0 open audit findings; 139+ pytest, Linux + Windows CI & Gitleaks green)` · **License:** `Apache-2.0`
+> **Version:** `v1.9.0` (`main @ 532961b6` · Published on PyPI) · **Status:** `🟢 Production (Deployed Across 21/21 Local Workspaces)` · **Internal Audit:** `Grade A+ (Pass 17, 0 open audit findings; 140+ pytest, Linux + Windows CI & Gitleaks green)` · **License:** `Apache-2.0`
 
 **[aim-joshua](https://github.com/BrianV1981/aim-joshua)** (*Joint Operational Systems for Heuristic User Automation*) is a lightweight, repo-level **agentic exoskeleton** (`joshua_os/` + `./aim` + `AGENTS.md` — automatically `.gitignore`-shielded so it never pollutes your project's commits).
 
