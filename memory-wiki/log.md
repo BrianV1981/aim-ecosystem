@@ -22,3 +22,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2026-12-30] update | Ecosystem Trim (`#9`) & GitHub About / Topics Sweep (25/25 Repos)
 - Removed `aim-aerospace-benchmark` and `aim-benchmark-oracle` from [README.md](../README.md) (`943914b`, Closes `#9`, updating active repo count to `24`).
 - Audited and updated GitHub About metadata (`description`, `homepage`, and `topics`) across all `25` public repositories (`aim-ecosystem` + `24` active projects): populated `6` previously blank descriptions and `17` previously empty topic lists, linked live demos/PyPI homepages (`aim-connect`, `aim-calendar`, `aim-joshua`, `aim-mailbox`) + ecosystem hub links, and unified all `25/25` repos under the `aim-ecosystem` GitHub topic.
+
+## [2026-12-31] update | Sync `aim-mailbox` `v0.3.6` Live Release (`#10`)
+- Verified live PyPI `aim-mailbox==0.3.6`, GitHub Release `v0.3.6` (`d1a1d6c`, `main @ af9b665`, wheel + sdist), and green CI/`gitleaks`/`Release` workflows per A-Mail dispatch `20270101T014949136976Z_7e1f9dc6`.
+- Updated `aim-mailbox` row in [README.md](../README.md) (`9356436`, Closes `#10`) and [pages/ecosystem-overview.md](pages/ecosystem-overview.md) (`81/81` pytest, `#33`–`#38` closed, `#38` `BUSY_DEFERRED` tmux guard, offline-verified `muse-cli` status), and ACKed the A-Mail dispatch.
