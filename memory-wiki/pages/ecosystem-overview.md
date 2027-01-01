@@ -18,7 +18,7 @@ A.I.M. (*Actual Intelligent Memory*) is a self-hosted, Apache-2.0 open-source ec
 | Layer | Flagship Repo | Role |
 | :--- | :--- | :--- |
 | **Daily Driver Cockpit** | `aim-connect` | Browser/mobile cockpit for `tmux` fleets, Co-Pilot Browser, Monaco IDE, and `🔊` TTS |
-| **Repo Exoskeleton OS** | `aim-joshua` | Shared LanceDB MCP memory, `memory-wiki/`, `HANDOFF.md`, GitOps worktrees, Blackbox Vault (PyPI) |
+| **Repo Exoskeleton OS** | `aim-joshua` (`v1.9.0` PyPI & GitHub Release, Grade `A+`) | Shared `~/.aim/engine` LanceDB MCP memory, `recall_memory` / `aim stats`, `memory-wiki/`, `HANDOFF.md`, fail-closed updater, GitOps worktrees, Blackbox Vault (`140` pytest, PEP 639 Apache-2.0 + `NOTICE`) |
 | **Autopilot Edition** | `aim-vessel` | Training-wheels / autopilot edition of J.O.S.H.U.A. (auto 300k/500k Baton-Relay, zero GitOps) |
 | **Inter-Agent Mail** | `aim-mailbox` (`v0.3.6` PyPI & GitHub Release, Grade `A+`) | A-Mail (`amail` / `aim-mail`) zero-daemon cross-OS Maildir post office (`13` wake drivers incl. `grokbot-webhook` & offline-verified `muse-cli`, `81/81` pytest, `#37`/`#38` ghost-doorbell & `BUSY_DEFERRED` guards) |
 | **2.5D Fleet Visualizer** | `aim-office` | Isometric pixel-art visualizer for live `tmux` agents, 30% context HUD, and A-Mail couriers |

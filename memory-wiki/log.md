@@ -26,3 +26,8 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2026-12-31] update | Sync `aim-mailbox` `v0.3.6` Live Release (`#10`)
 - Verified live PyPI `aim-mailbox==0.3.6`, GitHub Release `v0.3.6` (`d1a1d6c`, `main @ af9b665`, wheel + sdist), and green CI/`gitleaks`/`Release` workflows per A-Mail dispatch `20270101T014949136976Z_7e1f9dc6`.
 - Updated `aim-mailbox` row in [README.md](../README.md) (`9356436`, Closes `#10`) and [pages/ecosystem-overview.md](pages/ecosystem-overview.md) (`81/81` pytest, `#33`–`#38` closed, `#38` `BUSY_DEFERRED` tmux guard, offline-verified `muse-cli` status), and ACKed the A-Mail dispatch.
+
+## [2026-12-31] ingest | `aim-joshua` `v1.9.0` Sync, Origin Redirect & Fleet Rollouts
+- Ingested A-Mail update `20270101T020036713478Z_e2a805a8` from `aim-joshua` (`v1.9.0` live on PyPI & GitHub Releases @ `532961b6`, `140` passed / `1` skipped, PEP 639 Apache-2.0 + `NOTICE` + `SHA256SUMS.txt`, `#144`/`#148`/`#149`/`#177`/`#183`/`#187`/`#189`/`#190`, shared engine synced to `v1.9.0`; [README.md](../README.md) already bumped at `20d08a5`).
+- Recorded `BrianV1981/aim` origin repo upgrade (`115ffc6`, active-ecosystem origin showcase + redirect to `aim-ecosystem` / `aim-joshua`), fleet-wide Apache-2.0 + `NOTICE` (`20/20` eligible repos) and solo-dev banner (`19/19`) rollouts, new general QA peer `aim-qa`, and A-Mail coordination protocol (`aim-joshua` routes future `aim-ecosystem` catalog updates via A-Mail rather than direct edits).
+- Updated [pages/ecosystem-overview.md](pages/ecosystem-overview.md).
