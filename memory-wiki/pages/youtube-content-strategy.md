@@ -2,11 +2,13 @@
 
 Living playbook for promoting the A.I.M. Ecosystem across the A.I.M. YouTube channel and companion content formats. Update this page via `/aim-memory-wiki` as the Operator locks in channel voice, formats, metrics, and published episodes.
 
-## Channel Profile (Confirm with Operator)
-- **Channel Name / Handle:** `UNKNOWN` *(fill in during kickoff)*
+## Channel Profile & Production Model (Locked `2027-01-01`)
+- **Channel Name / Handle:** `TBD` *(branded around A.I.M. Ecosystem / `@BrianV1981`)*
 - **Target Audience:** Builders, indie developers, homelab / self-hosters, and AI power users tired of SaaS seat fees and vendor lock-in.
-- **Upload Cadence & Length:** `UNKNOWN` *(confirm short-form vs long-form mix, target weekly cadence)*
-- **Production Stack / Assets:** `UNKNOWN` *(screen capture, live `aim-connect` demos, interactive showcase, graphics/thumbnails)*
+- **Production Architecture (Dedicated Local `aim-studio` Agent):** Code-driven **Automated Video Factory** (isolated local co-agent repo so `aim-ecosystem` stays a clean public catalog).
+  - **Stage 1 (Default Baseline — Zero Camera, Zero AI-Slop Voiceovers):** Automated scripted Playwright/Chromium captures of live synthetic demos (`aim-connect`, `aim-calendar`) and deterministic terminal captures (`vhs`/`asciinema` for `aim-joshua` `./aim demo`) wrapped in **Emerald Matrix** kinetic captions, honest SaaS comparison cards, and bespoke royalty-free **Google Flow** music (`60–90s` launch clips for YouTube Shorts, Reddit, X, Facebook, and GitHub READMEs).
+  - **Stage 2 (Optional Narrated YouTube Walkthroughs, `2–4 min`):** Same declarative storyboard schema with an optional voice/avatar track — openly stylized **J.O.S.H.U.A. System Briefing** host (Google Flow character bookend/HUD + calm, dry local Qwen voice synthesis). Never generic "fake human YouTuber" AI narration.
+- **Link-Throttled Social Rule (e.g., Facebook Groups):** Publish zero-link, zero-dot-TLD posts directing readers to search Google for `"aim-ecosystem brianv1981"` (or specific project names like `"aim-joshua brianv1981"` / `"aim-calendar brianv1981"`).
 
 ## Proposed Content Pillars
 1. **A.I.M. Stack Spotlights & Live Demos:** End-to-end walkthroughs of real tools (`aim-connect` mobile cockpit, `aim-joshua` cross-harness memory baton pass, `aim-vessel` autopilot, `aim-office` pixel visualizer, `aim-grammar` `0 B` privacy replacement).
@@ -19,12 +21,17 @@ Living playbook for promoting the A.I.M. Ecosystem across the A.I.M. YouTube cha
 - **No Vaporware:** Explicitly label WIP / early-scaffold capabilities (e.g., `aim-vessel` `v0.1.0`) rather than presenting roadmap items as shipped.
 - **Public Repo Hygiene:** Keep all scripts, outlines, and notes in this repo free of private client verticals, credentials, or local host user paths.
 
-## Episode & Campaign Pipeline
-*(Populate as topics are approved with the Operator.)*
+## Episode & Campaign Pipeline (Wave 1 — 6 Flagships First)
+*(Executed by the local `aim-studio` video factory agent; release updates routed via A-Mail.)*
 
 | # | Working Title / Topic | Pillar | Status | Notes |
 |---|---|---|---|---|
-| 1 | `TBD — Kickoff Episode` | Spotlight / Manifesto | Backlog | Align with Operator on inaugural video |
+| 1 | **`aim-connect` (`v2.1.0`) — Pilot #1** | Flagship Spotlight | Next Up (`aim-studio`) | Automated capture of live GitHub Pages demo + Emerald Matrix kinetic captions + Google Flow music |
+| 2 | **`aim-calendar` (`v1.5.0`) Co-Flagship Exocortex** | Convergence Hub | Queued | Live interactive demo + AI Office Manager & Scoped MCP convergence story |
+| 3 | **`aim-joshua` (`v1.11.1`) Shared Cross-Harness Brain** | Architecture / Demo | Queued | Scripted terminal capture (`./aim demo`, `./aim search`, `--mode vessel`) |
+| 4 | **`aim-grammar` (`v1.9.7`) `0 B` Egress Writing Suite** | Honest Comparison | Queued | Offline Rust/WASM typing + `0 B` CDP egress proof vs. cloud grammar SaaS |
+| 5 | **`aim-md` (`v0.4.0`) Paywall-Free Knowledge OS** | Flagship Spotlight | Queued | Local PWA + `.canvas` + `$0` QR E2EE sync & `aim-md-mcp` |
+| 6 | **`aim-recorder` (`v1.1.1`) + `aim-mobile-backup` (`v0.8.1`)** | Android Exocortex | Queued | Zero-Play-Services call mastering + 4-stream delta pipeline into local Whisper |
 
 ## Related Pages
 - [Ecosystem Overview](ecosystem-overview.md)

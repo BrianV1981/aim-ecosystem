@@ -54,3 +54,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2027-01-01] update | Sync `aim-joshua` `v1.11.1` Patch (Vessel Symlink & `bwrap` Hardening, `#15`)
 - Verified live PyPI `aim-joshua==1.11.1` and GitHub Release `v1.11.1` (`main @ eca4977`, `4` assets, Pass 19 JOSH-045..047 closed, dual-OS shared MCP engines synced to `v1.11.1`) per A-Mail `20270102T011659191976Z_734c4b85`.
 - Updated [README.md](../README.md) (`edcf00f`, Closes `#15`) and [pages/ecosystem-overview.md](pages/ecosystem-overview.md) for `v1.11.1` (`--mode vessel` symlink boundary hardening, host-owned `~/.aim/vessel-backups/<seat>` vault, `launch_bwrap.sh --clearenv --new-session` `#212`), and ACKed the A-Mail dispatch.
+
+## [2027-01-01] update | Lock Automated Video Factory Strategy & Dedicated `aim-studio` Co-Agent
+- Locked the 2-stage faceless automated video factory model into [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md): Stage 1 automated real UI/terminal capture + Emerald Matrix kinetic captions + bespoke Google Flow music (`60–90s` launch clips), with an optional Stage 2 stylized J.O.S.H.U.A. System Briefing voice/character track (zero generic AI-slop voiceovers), plus Wave 1's 6-flagship queue starting with Pilot #1 (`aim-connect`).
+- Provisioned a dedicated local-only `aim-studio` co-agent workspace (`aim-joshua v1.11.1`, A-Mail registered, local `memory-wiki/` & `HANDOFF.md`) so `aim-ecosystem` remains a clean public directory while delegating automated video production to `aim-studio`.
