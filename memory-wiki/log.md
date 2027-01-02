@@ -62,3 +62,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2027-01-01] update | Archive `aim-vessel` & Legacy Forks into `aim-joshua` `v1.11.1` (Epic `#208` Complete, `#16`)
 - Verified live GitHub archive status (`archived: true`) on `aim-vessel`, `aim-claude`, `aim-grok`, and `aim-antigravity` per A-Mail `20270102T022312848962Z_3929d320` (`aim-joshua#208` & `#211` and `aim-calendar#69` closed; `aim-joshua v1.11.1` Pass 20 Grade `A+`, `47/47` `JOSH-*` closed).
 - Moved `aim-vessel` from active Section 3 into Deprecated/Consolidated/Legacy Repositories (`16` historical repos), marked `aim-antigravity`/`aim-grok`/`aim-claude` as archived, updated active repo counts (`23` active, `18/18` live GitHub Releases) in [README.md](../README.md) (`a3f8685`, Closes `#16`), synced [pages/ecosystem-overview.md](pages/ecosystem-overview.md) & [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md), and ACKed the A-Mail notice.
+
+## [2027-01-01] update | Sync `aim-recorder` `v1.1.1` (`c3fc36b`, `#17` Release Template Closed, `#17`)
+- Verified `BrianV1981/aim-recorder#17` closed at `main @ c3fc36b` (`102/102` pure-JVM tests, `RELEASE_NOTES_TEMPLATE.md` wired into `release.yml`, live `v1.1.1` release body synced) per A-Mail `20270102T033152193923Z_fc06148b`.
+- Updated `aim-recorder` pin (`c3fc36b`) and test count (`102/102`) in [README.md](../README.md) (`8838d4c`, Closes `#17`), and ACKed the A-Mail reply.
