@@ -30,7 +30,7 @@ Living playbook for promoting the A.I.M. Ecosystem across the A.I.M. YouTube cha
 | 2 | **`aim-calendar` (`v1.5.0`) Co-Flagship Exocortex** | Convergence Hub | Queued | Live interactive demo + AI Office Manager & Scoped MCP convergence story |
 | 3 | **`aim-joshua` (`v1.11.1`) Shared Cross-Harness Brain** | Architecture / Demo | Queued | Scripted terminal capture (`./aim demo`, `./aim search`, `--mode vessel`) |
 | 4 | **`aim-grammar` (`v1.9.7`) `0 B` Egress Writing Suite** | Honest Comparison | Queued | Offline Rust/WASM typing + `0 B` CDP egress proof vs. cloud grammar SaaS |
-| 5 | **`aim-md` (`v0.4.0`) Paywall-Free Knowledge OS** | Flagship Spotlight | Queued | Local PWA + `.canvas` + `$0` QR E2EE sync & `aim-md-mcp` |
+| 5 | **`aim-md` (`v0.5.0`) Paywall-Free Knowledge OS** | Flagship Spotlight | Queued | Local PWA + Tauri v2 + `.canvas` + `$0` QR E2EE sync & `aim-md-mcp` |
 | 6 | **`aim-recorder` (`v1.1.1`) + `aim-mobile-backup` (`v0.8.1`)** | Android Exocortex | Queued | Zero-Play-Services call mastering + 4-stream delta pipeline into local Whisper |
 
 ## Related Pages
