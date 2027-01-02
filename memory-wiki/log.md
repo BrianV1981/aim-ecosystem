@@ -66,3 +66,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2027-01-01] update | Sync `aim-recorder` `v1.1.1` (`c3fc36b`, `#17` Release Template Closed, `#17`)
 - Verified `BrianV1981/aim-recorder#17` closed at `main @ c3fc36b` (`102/102` pure-JVM tests, `RELEASE_NOTES_TEMPLATE.md` wired into `release.yml`, live `v1.1.1` release body synced) per A-Mail `20270102T033152193923Z_fc06148b`.
 - Updated `aim-recorder` pin (`c3fc36b`) and test count (`102/102`) in [README.md](../README.md) (`8838d4c`, Closes `#17`), and ACKed the A-Mail reply.
+
+## [2027-01-01] update | Sync `aim-mobile-backup` `v0.8.1` (`9cdfc4c`, `#30` Release Template Closed, `#18`)
+- Verified `BrianV1981/aim-mobile-backup#30` closed (`3ed700c`, `main @ 9cdfc4c`, `104/104` pure-JVM + Robolectric SDK 34 tests across 29 suites, `30/30` issues closed, `release.yml` wired with Quick Install & RCS ADB template + live `v0.8.1` synced) per A-Mail `20270102T033448152551Z_14cf97c6`.
+- Updated `aim-mobile-backup` pin (`9cdfc4c`) and test count (`104/104`) in [README.md](../README.md) (`3e84a88`, Closes `#18`), and ACKed the A-Mail reply.
