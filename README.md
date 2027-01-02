@@ -6,7 +6,7 @@
 [![Flagship Cockpit: AIM-Connect](https://img.shields.io/badge/%231_Flagship_Cockpit-AIM--Connect_v2.1.0-00d4ff.svg)](https://github.com/BrianV1981/aim-connect/releases/tag/v2.1.0)
 [![Co-Flagship Exocortex: AIM-Calendar](https://img.shields.io/badge/Co--Flagship_Exocortex-AIM--Calendar_v1.5.0-00ffa3.svg)](https://github.com/BrianV1981/aim-calendar/releases/tag/v1.5.0)
 [![Agent Exoskeleton: J.O.S.H.U.A.](https://img.shields.io/badge/Exoskeleton_OS-J.O.S.H.U.A._v1.11.1-10b981.svg)](https://github.com/BrianV1981/aim-joshua/releases/tag/v1.11.1)
-[![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.7_%7C_MD_v0.4.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
+[![Writing & Knowledge: AIM Grammar & AIM MD](https://img.shields.io/badge/Writing_%26_Knowledge-Grammar_v1.9.7_%7C_MD_v0.5.0-00ffa3.svg)](#-sovereign-writing--local-ai-suite-aim-grammar)
 [![Android Suite: Recorder & Mobile Backup](https://img.shields.io/badge/Android_Exocortex-Recorder_v1.1.1_%7C_Backup_v0.8.1-38bdf8.svg)](#-sovereign-android-exocortex-aim-recorder--aim-mobile-backup)
 [![Versions Synced](https://img.shields.io/badge/All_23_Repos_Synced-2027--01--01-slate.svg)](#-active-ecosystem-tools-honest-status--comparisons)
 
@@ -51,7 +51,7 @@ flowchart TD
 
     subgraph SovereignDesktop["✍️ Sovereign Desktop Writing & Knowledge OS (Shipped)"]
         Grammar["✍️ aim-grammar v1.9.7 (Chrome/Firefox MV3 · 3-OS Tauri HUD · VS Code · Obsidian — 0 B WAN)"]
-        AimMD["📓 aim-md v0.4.0 (CodeMirror 6 PWA · Tauri v2 · .canvas · $0 QR E2EE Sync & Publish)"]
+        AimMD["📓 aim-md v0.5.0 (CodeMirror 6 PWA · Tauri v2 · .canvas · $0 QR E2EE Sync & Publish)"]
     end
 
     subgraph MobileExocortex["📅 Operational Exocortex & Convergence Hub (Shipped)"]
@@ -218,11 +218,11 @@ flowchart LR
 
 ## 📓 Sovereign Knowledge & Markdown OS: [A.I.M. MD (`aim-md`)](https://github.com/BrianV1981/aim-md)
 
-> **Version:** `v0.4.0` (`main @ 14eb0ba`; code @ `1d406a6`; GitHub Release `v0.4.0` live + post-release `#16`–`#19` merged on `main`) · **Status:** `🟢 Production Knowledge OS` · **Internal Audit:** `Grade A (Pass 2, 38/38 findings closed; 109/109 automated tests: 76 pytest + 28 Vitest + 5 Cargo; multi-OS CI 5/5 green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Free E2EE Sync & Static Publish Forever)
+> **Version:** [`v0.5.0`](https://github.com/BrianV1981/aim-md/releases/tag/v0.5.0) (`main @ bfb78ea`; `6` verified release assets incl. Windows Tauri v2 `.exe`/`.msi` + wheel/sdist + `SHA256SUMS.txt`) · **Status:** `🟢 Production Knowledge OS` · **Internal Audit:** `Grade A (Pass 2, 38/38 findings closed; 110/110 automated tests: 77 pytest + 28 Vitest + 5 Cargo; multi-OS CI 5/5 green)` · **License:** `Apache-2.0` · **Cost:** `$0` (Free E2EE Sync & Static Publish Forever)
 
 **[aim-md](https://github.com/BrianV1981/aim-md)** is a 100% open-source, paywall-free, local-first Markdown, Calendar, and AI-Native Knowledge OS engineered to replace closed-source Obsidian across Windows, Linux, and macOS (native Tauri v2 desktop) plus Android and iOS (installable offline-capable PWA). Built from an empirical scan of `12,353` community plugins, `aim-md` keeps **100% drop-in plain `.md` and JSON Canvas 1.0 (`.canvas`) fidelity** (opening existing Obsidian vaults, `aim-calendar` `YYYY-MM-DD.md` Daily Notes, and repo `memory-wiki/` folders with zero migration) while baking the highest-demand workflows natively into audited core code—with **zero unsandboxed third-party JavaScript execution** and **`$0` built-in E2EE sync and static web publishing**.
 
-### What Works Today (`v0.4.0` + `#16`–`#19`)
+### What Works Today (`v0.5.0`)
 - **CodeMirror 6 Live-Preview, `.canvas` Visual Boards & GFM Spreadsheet Formulas:** FastAPI multi-vault daemon + air-gapped React/Vite/CodeMirror 6 PWA (6 canonical `aim-grammar` themes, self-hosted `.woff2` fonts, `0` CDN pings) + thin `~10 MB` **Tauri v2** desktop wrapper. Supports `[[wikilinks]]`, `![[embeds]]` (media, note transclusion, interactive JSON Canvas 1.0 `.canvas` pan/zoom boards), YAML frontmatter, interactive GFM tables with **visual grid editing, column sorting & zero-`eval()` spreadsheet formulas** (`=SUM`, `=AVG`, `=MIN`, `=MAX`, `=COUNT`, `=ROUND`), and atomic SHA-256 ETag concurrency (`409` protection + OS advisory file locks).
 - **Daily / Weekly / Monthly Periodic Rollups, Native Dataview & Kanban:** First-class `YYYY-MM-DD.md` Daily Notes plus **ISO-8601 Weekly (`YYYY-Www.md`) and Monthly (`YYYY-MM.md`) Periodic Notes** with idempotent `<!-- aim-rollup:start/end -->` task/link/tag aggregation, native zero-JS `aim-query` YAML and Obsidian `dataview` (`TABLE`, `LIST`, `TASK`) blocks, vault-wide task rollups, and `## Column` / `- [ ] Card` Markdown Kanban boards.
 - **Native A.I.M. Ecosystem Media Bridge & `AIMENC1` Wire Compatibility:** Plays `aim-recorder` (`.m4a`/`.ogg`/`.opus`/`.flac`/`.mp3`/`.wav`) recordings inline via HTTP `206` byte-range streaming with clickable Schema v2.1 `.props/<stem>.json` timestamp bookmarks, `.props/media/*.jpg` evidence photos, GPS geotags, SHA-256 provenance chain verification, and `aim-mobile-backup` MMS photo strips—sharing byte-for-byte `AIMENC1` (`41`-byte AAD) encryption envelope compatibility with `aim-mobile-backup`.
@@ -231,7 +231,7 @@ flowchart LR
 
 ### How `aim-md` Compares to Obsidian & Open-Source Note Platforms
 
-| Capability | **A.I.M. MD (`v0.4.0`, Apache-2.0)** | **Obsidian** (Closed-Source) | **Logseq / Joplin** (AGPL-3.0) |
+| Capability | **A.I.M. MD (`v0.5.0`, Apache-2.0)** | **Obsidian** (Closed-Source) | **Logseq / Joplin** (AGPL-3.0) |
 | :--- | :--- | :--- | :--- |
 | **On-Disk Format & Lock-In** | **Plain `.md` + `.canvas` folders** (100% Obsidian drop-in) | Plain `.md` + `.canvas` folders | Outliner / SQLite DB + UUID blobs |
 | **Multi-Device E2EE Sync** | **`$0` built-in** (1-click `aimpair1:` QR, Tailscale/LAN, S3/R2, WebDAV, Git + `AIMENC1` + OS Keyring) | `$4–$5/mo` paywall (or fragile 3rd-party plugins) | Paid cloud sync or manual Git/WebDAV |
@@ -252,7 +252,7 @@ flowchart LR
     Rec -->|"RSA-4096 X.509 Cert-Pinned IPC\nACTION_RECORDING_FINALIZED"| Mob["📦 aim-mobile-backup v0.8.1\n4-Stream Incremental Delta Shipper\nSMS · Raw Binary MMS/RCS · Calls · 7-Source Audio"]
     Mob -->|"Two-Phase SHA-256 ACK\n(4s LAN -> Tailscale / CF)"| Cal["📅 aim-calendar v1.5.0 (:8765)\nWhisper large-v3 + Pyannote · Vision\nEmail · GCal · AI Office Manager · MCP"]
     Mob -->|"Optional AIMENC1 AES-256-GCM\n(210k PBKDF2 · 41B AAD)"| Cloud["☁️ Standalone Storage Targets\nWebDAV · S3/R2 SigV4\nPKCE Drive / Dropbox / OneDrive"]
-    Cal -.->|"Daily Notes & Audio Sidecars"| MD["📓 aim-md v0.4.0 (Plain .md Vaults)"]
+    Cal -.->|"Daily Notes & Audio Sidecars"| MD["📓 aim-md v0.5.0 (Plain .md Vaults)"]
     Cal -.->|"1-Tap Chronological Restore"| Mob
     Cloud -.->|"1-Tap Encrypted Cloud Restore"| Mob
 ```
@@ -332,7 +332,7 @@ Every active repository in the stack is grouped below with its **verified versio
 | Tool | Version | Real Status | Replaces (Paid SaaS) | Replaces (Existing OSS) | Why Use A.I.M. / Honest Caveat |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[aim-grammar](https://github.com/BrianV1981/aim-grammar)** | [`v1.9.7`](https://github.com/BrianV1981/aim-grammar/releases/tag/v1.9.7) (`13/13` assets; `main @ b45ada9`) | `🟢 Daily Driver` *(Audit `A+`, Pass 28 `35/35` closed; `209/209` Vitest + `6/6` Rust + `5/5` Worker + `4/4` E2E + 3/3 OS HUD CI green; `Apache-2.0`)* | Cloud grammar & writing SaaS (`$120–$360/yr`) | Bare browser spellcheck / heavy JVM grammar servers | Flagship 5-workspace local-first writing, grammar, `.aim-pack.json` macro/dictionary & language-learning suite (Chrome/Firefox MV3, 3-OS Tauri v2 Desktop HUD, VS Code, Obsidian) with 30K/50K quantized offline LM, System-One local AI routing, Exam-Safe SHA-256 receipts & verifiable `0 B` egress ([see full showcase](#-sovereign-writing--local-ai-suite-aim-grammar)). **Honest Caveat:** Non-English coverage (`es`/`fr`/`de`) is narrower than 30+-language suites; mobile IME & native Office add-ins not yet built. |
-| **[aim-md](https://github.com/BrianV1981/aim-md)** | [`v0.4.0`](https://github.com/BrianV1981/aim-md/releases/tag/v0.4.0) (`main @ 14eb0ba`; `#16`–`#19` merged) | `🟢 Production Knowledge OS` *(Audit `A`, Pass 2 `38/38` closed; `109/109` tests: `76` pytest + `28` Vitest + `5` Cargo; multi-OS CI `5/5` green; `Apache-2.0`)* | Obsidian Sync (`$4–$5/mo`) + Obsidian Publish (`$8–$10/mo`) | Electron note apps / fragile JS plugin stacks | Flagship local-first Markdown, Calendar & AI-Native Knowledge OS (FastAPI + CodeMirror 6 PWA + `~10 MB` Tauri v2): 100% plain `.md`/`.canvas` drop-in, Weekly/Monthly periodic rollups, native Dataview/Kanban/table formulas, `aim-recorder` v2.1 audio bookmarks, `$0` `aimpair1:` QR E2EE sync & static publisher, LanceDB + 12-tool `aim-md-mcp`, HUD Edit/Lock mode & `FolderNavigator` ([see full showcase](#-sovereign-knowledge--markdown-os-aim-md-aim-md)). |
+| **[aim-md](https://github.com/BrianV1981/aim-md)** | [`v0.5.0`](https://github.com/BrianV1981/aim-md/releases/tag/v0.5.0) (`6` assets; `main @ bfb78ea`) | `🟢 Production Knowledge OS` *(Audit `A`, Pass 2 `38/38` closed; `110/110` tests: `77` pytest + `28` Vitest + `5` Cargo; multi-OS CI `5/5` green; `Apache-2.0`)* | Obsidian Sync (`$4–$5/mo`) + Obsidian Publish (`$8–$10/mo`) | Electron note apps / fragile JS plugin stacks | Flagship local-first Markdown, Calendar & AI-Native Knowledge OS (FastAPI + CodeMirror 6 PWA + `~10 MB` Tauri v2): 100% plain `.md`/`.canvas` drop-in, Weekly/Monthly periodic rollups, native Dataview/Kanban/table formulas, `aim-recorder` v2.1 audio bookmarks, `$0` `aimpair1:` QR E2EE sync & static publisher, LanceDB + 12-tool `aim-md-mcp`, HUD Edit/Lock mode & `FolderNavigator` ([see full showcase](#-sovereign-knowledge--markdown-os-aim-md-aim-md)). |
 
 ---
 
