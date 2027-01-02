@@ -77,3 +77,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 
 ## [2027-01-01] update | Record Official A.I.M. YouTube Channel (`@ActualIntelligentMemory`)
 - Recorded official YouTube channel handle and URL (`@ActualIntelligentMemory` — `https://www.youtube.com/@ActualIntelligentMemory`) in [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md) and synced into `aim-studio`.
+
+## [2027-01-02] update | Sync `aim-grammar` `v1.9.8` Live GitHub Release (`13/13` Assets, Pass 30 `A+`, `#20`)
+- Verified live GitHub Release `v1.9.8` (`tag v1.9.8 @ ae6397e`, `main @ 1a8d60d`, `13/13` cross-platform assets + `SHA256SUMS.txt`), Pass 30 Grade `A+` (`37/37` findings closed), `aim-qa` Wave 6 `70/70` PASS, `217/217` Vitest + `6/6` Worker + `6/6` Rust + `4/4` E2E, and redeployed `aim-grammar-tickets` Cloudflare Worker (`11bbdc95-408f-45e1-b222-2195b58d528b`) per A-Mail `20270102T050019932920Z_f38035da`.
+- Updated `aim-grammar` badge, Product-Truth banner, Mermaid node, flagship showcase, and catalog row to `v1.9.8` in [README.md](../README.md) (`2e18e4f`, Closes `#20`), synced [pages/ecosystem-overview.md](pages/ecosystem-overview.md) & [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md), and ACKed the A-Mail notice.
