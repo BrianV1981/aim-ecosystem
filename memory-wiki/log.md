@@ -50,3 +50,7 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2027-01-01] update | Sync `aim-joshua` `v1.11.0` (`--mode vessel` Unified Kernel, `#14`)
 - Verified live PyPI `aim-joshua==1.11.0` and GitHub Release `v1.11.0` (`tag v1.11.0 @ ce0b50c`, `main @ ef555f6`, `4` assets incl. `aim-joshua-v1.11.0.zip` & `SHA256SUMS.txt`, `228` passed / `1` skipped, `56.89%` coverage, dual-OS shared MCP engines synced to `v1.11.0`) per A-Mail `20270102T002534599673Z_356c0219`.
 - Updated `aim-joshua` badge, Mermaid node, flagship banner/bullets/Vessel Mode callout, and `aim-vessel` table row in [README.md](../README.md) (`e9e3aca`, Closes `#14`) and [pages/ecosystem-overview.md](pages/ecosystem-overview.md) to reflect native `--mode vessel` unification (`aim-vessel` console script, `install-vessel.sh`/`install-vessel.ps1`, `./aim vessel`, `./aim seat-backup`), and ACKed the A-Mail dispatch.
+
+## [2027-01-01] update | Sync `aim-joshua` `v1.11.1` Patch (Vessel Symlink & `bwrap` Hardening, `#15`)
+- Verified live PyPI `aim-joshua==1.11.1` and GitHub Release `v1.11.1` (`main @ eca4977`, `4` assets, Pass 19 JOSH-045..047 closed, dual-OS shared MCP engines synced to `v1.11.1`) per A-Mail `20270102T011659191976Z_734c4b85`.
+- Updated [README.md](../README.md) (`edcf00f`, Closes `#15`) and [pages/ecosystem-overview.md](pages/ecosystem-overview.md) for `v1.11.1` (`--mode vessel` symlink boundary hardening, host-owned `~/.aim/vessel-backups/<seat>` vault, `launch_bwrap.sh --clearenv --new-session` `#212`), and ACKed the A-Mail dispatch.
