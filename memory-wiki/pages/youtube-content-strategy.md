@@ -3,7 +3,7 @@
 Living playbook for promoting the A.I.M. Ecosystem across the A.I.M. YouTube channel and companion content formats. Update this page via `/aim-memory-wiki` as the Operator locks in channel voice, formats, metrics, and published episodes.
 
 ## Channel Profile & Production Model (Locked `2027-01-01`)
-- **Channel Name / Handle:** `TBD` *(branded around A.I.M. Ecosystem / `@BrianV1981`)*
+- **Channel Name / Handle:** **Actual Intelligent Memory (`@ActualIntelligentMemory`)** — https://www.youtube.com/@ActualIntelligentMemory
 - **Target Audience:** Builders, indie developers, homelab / self-hosters, and AI power users tired of SaaS seat fees and vendor lock-in.
 - **Production Architecture (Dedicated Local `aim-studio` Agent):** Code-driven **Automated Video Factory** (isolated local co-agent repo so `aim-ecosystem` stays a clean public catalog).
   - **Stage 1 (Default Baseline — Zero Camera, Zero AI-Slop Voiceovers):** Automated scripted Playwright/Chromium captures of live synthetic demos (`aim-connect`, `aim-calendar`) and deterministic terminal captures (`vhs`/`asciinema` for `aim-joshua` `./aim demo`) wrapped in **Emerald Matrix** kinetic captions, honest SaaS comparison cards, and bespoke royalty-free **Google Flow** music (`60–90s` launch clips for YouTube Shorts, Reddit, X, Facebook, and GitHub READMEs).

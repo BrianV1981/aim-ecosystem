@@ -74,3 +74,6 @@ Append-only chronological record of `/aim-memory-wiki` ingestion checkpoints.
 ## [2027-01-01] update | Sync `aim-md` `v0.5.0` Live Release (`bfb78ea`, `#20` Closed — All 3/3 Windows Sidecar Follow-Ups Complete, `#19`)
 - Verified `BrianV1981/aim-md#20` closed (`main @ bfb78ea`, `110/110` tests, `5/5` multi-OS CI green) and live GitHub Release `v0.5.0` with `6` verified assets (Windows Tauri v2 `.exe`/`.msi` + wheel/sdist + `SHA256SUMS.txt`) per A-Mail `20270102T033632227110Z_263f8c18`.
 - Updated `aim-md` badge, Mermaid nodes, flagship showcase, and catalog row to `v0.5.0` in [README.md](../README.md) (`6c6ff1e`, Closes `#19`), synced [pages/ecosystem-overview.md](pages/ecosystem-overview.md) & [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md), and ACKed the A-Mail reply (all `3/3` Windows Sidecar follow-ups now closed).
+
+## [2027-01-01] update | Record Official A.I.M. YouTube Channel (`@ActualIntelligentMemory`)
+- Recorded official YouTube channel handle and URL (`@ActualIntelligentMemory` — `https://www.youtube.com/@ActualIntelligentMemory`) in [pages/youtube-content-strategy.md](pages/youtube-content-strategy.md) and synced into `aim-studio`.
